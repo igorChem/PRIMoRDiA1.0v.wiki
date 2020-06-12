@@ -1,0 +1,10 @@
+# Welcome to the PRIMoRDiA1.0v wiki!
+
+This is the release of first stable version of PRIMoRDiA software Executable.
+In this development stage, we are keeping provisionally the source code closed,until license details and academic publication process completion.
+
+In the wiki pages we will concentrate on usage examples and more complex tutorials. For theory and complete description of the software usage and requirements, see the userguide pdf file provided in the present repository.  
+
+PRIMoRDiA ( PRIMoRDiA Macromolecular Reactivity Descriptors Access ) is a shared memory parallel software
+written in C++ for post electronic structure calculations, that efficiently reads output files from most used quantum mechanics packages, storing molecular information and processing it to generate several descriptors to evaluate the global and local reactivity of molecular systems. PRIMoRDiA supports the main reactivity descriptors of the Conceptual Density Functional Theory, the most famous and used reactivity theory, which works from response variables of the electronic structure of the molecules, as also other electrostatics properties.
+ 
