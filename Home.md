@@ -1,4 +1,6 @@
 # Welcome to the PRIMoRDiA1.0v wiki!
+![Logo](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/logo.png)
+
 
 This is the release of first stable version of PRIMoRDiA software Executable.
 In this development stage, we are keeping provisionally the source code closed,until license details and academic publication process completion.
