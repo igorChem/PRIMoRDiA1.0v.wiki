@@ -14,3 +14,5 @@ written in C++ for post electronic structure calculations, that efficiently read
 This present repository can be cloned or downloaded as a zip file.
 The executable should works in all LINUX machines with the x86_64 architectures. 
 Thus there are no installation process needed as you can execute the application given the full path or using an alias defined on your .bashrc file. 
+
+Some problems may occur in the application execution if you do not have missing shared libraries. The execution error must point the missing library, as the openMP for instance, and you can fixed the problem installing the libraries. Other errors we asked to be reported in the [issues](https://github.com/igorChem/PRIMoRDiA1.0v/issues) page of the present repository. 
