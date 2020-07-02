@@ -31,5 +31,5 @@ The application requires at least one mandatory flag indicating the type of run,
 One of the run options is made to automate the input generation from quantum chemistry packages output files in the current folder. 
 The flag that must to be set after the executable name is "-input", as the "-op" indicating the calculation option, that varies from 1 up to 3, and "-p" flag indicating the Quantum Chemistry Package. This flags are and one valid value for that must to be provided, the other have default values, such as "-grid", that are the cube resolution to be generate and has 0 as default value, and "-lh" that indicates the local hardness method to be calculated and output in a cube file, with the default as "none". 
 
-`computer@user:$ /path/to/PRIMoRDiA/PRIMoRDiA_1.0v_LINUX64 -input -op 3 -grid 40 -p mopac -lh LCP
+`computer@user:$ /path/to/PRIMoRDiA/PRIMoRDiA_1.0v_LINUX64 -input -op 3 -grid 40 -p mopac -lh LCP`
 
