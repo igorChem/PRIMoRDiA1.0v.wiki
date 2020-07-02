@@ -14,10 +14,22 @@ written in C++ for post electronic structure calculations, that efficiently read
 
 This present repository can be cloned or downloaded as a zip file.
 The executable should works in all LINUX machines with the x86_64 architectures. 
-Thus there are no installation process needed as you can execute the application given the full path or using an alias defined on your .bashrc file. 
+Thus there are no installation process needed as you can execute the application given the full path or using an alias defined on your .bashrc file. This can be done with the following line command in your terminal emulator.
+
+`echo "alias primordia='/home/user/path/to/executable/PRIMoRDiA1.0v/PRIMoRDiA_1.0v_LINUX64 ' > ~/.bashrc
 
 Some problems may occur in the application execution if you do not have missing shared libraries. The execution error must point the missing library, as the openMP for instance, and you can fixed the problem installing the libraries. Other errors we asked to be reported in the [issues](https://github.com/igorChem/PRIMoRDiA1.0v/issues) page of the present repository. 
 
 # General Usage 
 
+The application requires at least one mandatory flag indicating the type of run, some positional arguments and other optional flags and arguments that can be set in any order. In the code below we present a example with the "-f" flag indicating that a input file is provided with the options for the main function of PRIMoRDiA executable, that are the Reactivity Descriptor calculation. After the main flag "-f", the name of input file must to be provided, i.e., is a **positional argument**. The flag "-np" stands for the maximum number of virtual threads allowed to be used, that is provided as an integer after that flag. The "-log" and "-verbose" are optional flags that can be positioned in any order after the main arguments. 
+
+`computer@user:$ /path/to/PRIMoRDiA/PRIMoRDiA_1.0v_LINUX64 -f input -np 4 -log -verbose`
+
 # Creating Input to Calculate the Reactivity Descriptors
+
+One of the run options is made to automate the input generation from quantum chemistry packages output files in the current folder. 
+The flag that must to be set after the executable name is "-input", as the "-op" indicating the calculation option, that varies from 1 up to 3, and "-p" flag indicating the Quantum Chemistry Package. This flags are and one valid value for that must to be provided, the other have default values, such as "-grid", that are the cube resolution to be generate and has 0 as default value, and "-lh" that indicates the local hardness method to be calculated and output in a cube file, with the default as "none". 
+
+`computer@user:$ /path/to/PRIMoRDiA/PRIMoRDiA_1.0v_LINUX64 -input -op 3 -grid 40 -p mopac -lh LCP
+
