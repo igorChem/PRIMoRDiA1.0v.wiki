@@ -31,5 +31,15 @@ The application requires at least one mandatory flag indicating the type of run,
 One of the run options is made to automate the input generation from quantum chemistry packages output files in the current folder. 
 The flag that must to be set after the executable name is "-input", as the "-op" indicating the calculation option, that varies from 1 up to 3, and "-p" flag indicating the Quantum Chemistry Package. This flags are and one valid value for that must to be provided, the other have default values, such as "-grid", that are the cube resolution to be generate and has 0 as default value, and "-lh" that indicates the local hardness method to be calculated and output in a cube file, with the default as "none". 
 
-`computer@user:$ /path/to/PRIMoRDiA/PRIMoRDiA_1.0v_LINUX64 -input -op 3 -grid 40 -p mopac -lh LCP`
+`computer@user:$ /path/to/PRIMoRDiA/PRIMoRDiA_1.0v_LINUX64 -input -op 1 -grid 40 -p mopac -lh LCP`
+
+This command above will generate a file with the basic structure of a input file required for the reactivity descriptors evaluation by PRIMoRDiA software for the mopac output files found on the current directory, like in the box code shown below. The run option 1, indicated by the integer provided after the flag "-op" indicates that the RD calculations for these files must be performed with the frozen orbital approximation, a type of calculation, in the userguide more details about the methods and theory can be found. 
+
+'
+eband 1
+1 /home/igorchem/PRIMoRDiA1.0v/data_test/tutorials/tutorial_1/acrolein_orca.out LCP 40 mopac
+1 /home/igorchem/PRIMoRDiA1.0v/data_test/tutorials/tutorial_1/acrolein.out LCP 40 mopac
+1 /home/igorchem/PRIMoRDiA1.0v/data_test/tutorials/tutorial_1/acrolein.aux LCP 40 mopac
+
+'
 
