@@ -8,7 +8,7 @@ To follow this tutorial you can use  the files in our [data_test](https://github
 
 `computer@user:$ /path/to/PRIMoRDiA/PRIMoRDiA_1.0v_LINUX64 -input -op 1 -grid 40 -p mopac -lh LCP`
 
-In this tutorial you will calculate and compare the reactivity descriptors of the acrolein molecule from different quantum chemistry methods. First, edit the (primordia.input)[https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/tutorial_1/primordia.input]  file
+In this tutorial you will calculate and compare the reactivity descriptors of the acrolein molecule from different quantum chemistry methods. First, edit the [primordia.input](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/tutorial_1/primordia.input)  file
 as below
 
 
