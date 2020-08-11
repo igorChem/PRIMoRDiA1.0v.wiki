@@ -8,10 +8,18 @@ To follow this tutorial you can use  the files in our [data_test](https://github
 
 `computer@user:$ /path/to/PRIMoRDiA/PRIMoRDiA_1.0v_LINUX64 -input -op 1 -grid 40 -p mopac -lh LCP`
 
-In this tutorial you will calculate and compare the reactivity descriptors of the acrolein molecule from different quantum chemistry methods. First, edit the [primordia.input](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/tutorial_1/primordia.input)  file
-as below
+In this tutorial you will calculate and compare the reactivity descriptors of the acrolein molecule from different quantum chemistry methods from the four supported quantum chemistry packages. First, edit the [primordia.input](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/tutorial_1/primordia.input) file
+as in the figure below. The extraRD makes the program produce the other local reactivity descriptors and output in cube files. you don't need to put the entire path of the files if execute the program in their folder. 
 
+![new input](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/tutorial_1/image1_tutorial1.png)
 
+Save the files as primordia.input2 and run the program to get the reactivity descriptors using the following command
+
+`/path/to/PRIMORDiA1.0v/PRIMoRDiA_1.0v_LINUX64 -f primordia.input2`
+
+In your terminal will appear a message signalling that the program started its execution and if none error messages appear in the screen, the calculations finish with the message of the elapsed time of the calculations, like in the example below.
+
+![scrren_output](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/tutorial_1/imagem2_tutorial1.png)
 
 
 # Results Analysis
