@@ -54,4 +54,13 @@ Hardness is the second derivative of the electronic energy in respect of the num
 From a ideal donor, the stabilization energy of a system to receive all electrons possible is measured by the total electrophilicity, or just electrophilicity as is outputted by PRIMoRDiA. The corresponding maximum number of electrons that the system can receive is given by nMax descriptor, and finally, the famous difference between the frontier molecular orbitals, HOMO and LUMO, 'gap' are the last descriptor in the list. For the FOA method, the gap and hardness are the same quantity, although, for finite differences approximation method this is not true and the two information can be relevant. 
 
 ## Local Descriptors
- 
+Now, we will analyse and interpret the calculated local descriptors, which are quantities that are assigned to a point in the three-dimensional space. There are two common ways of representing the local descriptors for molecules, which are implemented in PRIMoRDiA. The first is the condensed to atom, where the values are assigned for each atom and are outputted as a list. All entries of the input file  produce a '.lrd ', specifically for FOA methods (option 1 in the input file) the files suffix 'FOA.lrd'. Thus, we must have four of these files in our directory, as we can verify using 'ls' command in Linux terminal. like in the image below
+
+![list_lrd](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/tutorial_1/imagem6_tutorial1.png)
+
+There are plenty information here to explore in these files, fourteen local descriptors assigned for the eight atoms of the molecule for each entry in the PRIMoRDiA input file. You can start by opening one of those files, such as acroleinFOA.lrd and copying it iformation to a LibreOffice Calc sheet ( or Excel ), as shown in the figure below. 
+
+![condensed_rd](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/tutorial_1/condensed_rd.png)
+
+
+
