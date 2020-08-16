@@ -60,9 +60,9 @@ Now, we will analyse and interpret the calculated local descriptors, which are q
 
 There are plenty information here to explore in these files, fourteen local descriptors assigned for the eight atoms of the molecule for each entry in the PRIMoRDiA input file. You can start by opening one of those files, such as acroleinFOA.lrd and copying it iformation to a LibreOffice Calc sheet ( or Excel ), as shown in the figure below. 
 
-![img7](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T1_img7.png)
+![img7](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T1_img8.png)
 
-![img8](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T1_img8.png)
+![img8](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T1_img7.png)
 
 ![img9](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T1_img9.png)
 
