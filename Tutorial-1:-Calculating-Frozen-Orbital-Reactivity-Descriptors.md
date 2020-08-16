@@ -14,7 +14,7 @@ To follow this tutorial you can use  the files in our [data_test](https://github
 In this tutorial you will calculate and compare the reactivity descriptors of the acrolein molecule from different quantum chemistry methods from the four supported quantum chemistry packages. First, edit the [primordia.input](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/tutorial_1/primordia.input) file
 as in the figure below. The 'extraRD' in the first line make the program produce the other local reactivity descriptors and output in GAUSSIAN formatted cube files. The 'LCP' option requires the program to make the local hardness calculations using the Local Chemical Potential method (see more about this in the userguide), and the '40' indicate the grid granularity of the cube files produced.  You don't need to put the entire path of the files if execute the program in their folder. 
 
-![new input](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/tutorial_1/image1_tutorial1.png)
+![new input](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T1_img1.png)
 
 Save the files as primordia.input2 and run the program to get the reactivity descriptors using the following command
 
@@ -22,11 +22,11 @@ Save the files as primordia.input2 and run the program to get the reactivity des
 
 In your terminal will appear a message signalling that the program started its execution and if none error messages appear in the screen, the calculations finish with the message of the elapsed time of the calculations, like in the example below.
 
-![scrren_output](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/tutorial_1/imagem2_tutorial1.png)
+![scrren_output](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T1_img2.png)
 
 Now, list the files in your folder, or simply look through your file manager, and you must see the following files
 
-![file_list](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/tutorial_1/image3_tutorial1.png)
+![file_list](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T1_img3.png))
 
 As you can see, I am using the folder where the tutorial files are, but you can copy the files anywhere. The important thing here is to verify the existence of the files that contains the calculation results. First, the primordia.log file contains all relevant details of the calculation, when started, what files were processed, errors and warnings and etc. Second, search for the primordia.global, in this file the global reactivity descriptors are summarized for all entries of the input provided. If you required a grid value greater than zero, which was the case ( we required '40' of grid granularity ), there must be in your folder files with extensions '.cube'. containing the scalar field information of the reactivity descriptors that can be plotted using graphical packages. Always, the local ractivity descriptors will be produced in the condensed to atoms representation type, which is a representation type the assigns the descriptors values for each atom, and they are provided for each entry in the input file with a '.lrd' extension. 
 
@@ -38,11 +38,11 @@ In the next section we  will learn how to open and interpret this files.
 
 You can start viewing the global descriptors calculated for each entry  in the input, opening the primordia.input2.global in your text editor, as showed in the figure below
 
-![global_results](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/tutorial_1/imgem4_tutorial1.png)
+![global_results](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T1_img4.png))
 
 A useful tip is to select all in the text editor and paste in libre office calc, as in the fiure below
 
-![global_calc](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/tutorial_1/imagem5_tutorial1.png)
+![global_calc](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T1_img5.png))
 
 These quantities are properties that represent all the system, mainly related with their capacity to transfer or receive electron density. Other values that also are in the PRIMoRDiA output are not direct reactivity descriptors but can be useful electronic properties that the user could want to extract from a series of outputs. The mathematical development of such descriptors can be found well detailed in the user guide. The values in the primordia.input2.global were calculated for the same molecules with the electronic structure calculated with different quantum chemistry methods. The first line, where the name of the system is only 'acrolein', AM1 semiempirical hamilonian were applied for the acrolein molecule with MOPAC software. You can observe that is the only line where the 'HOF' column have no zero value, which means Heat of formation, a termochemical property that MOPAC always calculate. Our ORCA output file is from a Hartree-Fock with 6-311g* calculation of the acrolein molecule. in the GAUSSIAN the calculations were done with a DFT functional B3LYP using 6-31g* basis set. 
 And, finally, for GAMESS package the acrolein calculations were performed with Hartree-Fock 6-311g, as for ORCA. 
@@ -56,11 +56,11 @@ From a ideal donor, the stabilization energy of a system to receive all electron
 ## Local Descriptors
 Now, we will analyse and interpret the calculated local descriptors, which are quantities that are assigned to a point in the three-dimensional space. There are two common ways of representing the local descriptors for molecules, which are implemented in PRIMoRDiA. The first is the condensed to atom, where the values are assigned for each atom and are outputted as a list. All entries of the input file  produce a '.lrd ', specifically for FOA methods (option 1 in the input file) the files suffix 'FOA.lrd'. Thus, we must have four of these files in our directory, as we can verify using 'ls' command in Linux terminal. like in the image below
 
-![list_lrd](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/tutorial_1/imagem6_tutorial1.png)
+![list_lrd](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T1_img6.png))
 
 There are plenty information here to explore in these files, fourteen local descriptors assigned for the eight atoms of the molecule for each entry in the PRIMoRDiA input file. You can start by opening one of those files, such as acroleinFOA.lrd and copying it iformation to a LibreOffice Calc sheet ( or Excel ), as shown in the figure below. 
 
-![condensed_rd](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/tutorial_1/condensed_rd.png)
+![condensed_rd](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T1_img7.png))
 
 
 
