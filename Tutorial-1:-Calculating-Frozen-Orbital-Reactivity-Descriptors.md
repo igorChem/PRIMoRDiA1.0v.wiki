@@ -38,11 +38,11 @@ In the next section we  will learn how to open and interpret this files.
 
 You can start viewing the global descriptors calculated for each entry  in the input, opening the primordia.input2.global in your text editor, as showed in the figure below
 
-![global_results](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T1_img4.png))
+![global_results](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T1_img4.png)
 
 A useful tip is to select all in the text editor and paste in libre office calc, as in the fiure below
 
-![global_calc](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T1_img5.png))
+![global_calc](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T1_img5.png)
 
 These quantities are properties that represent all the system, mainly related with their capacity to transfer or receive electron density. Other values that also are in the PRIMoRDiA output are not direct reactivity descriptors but can be useful electronic properties that the user could want to extract from a series of outputs. The mathematical development of such descriptors can be found well detailed in the user guide. The values in the primordia.input2.global were calculated for the same molecules with the electronic structure calculated with different quantum chemistry methods. The first line, where the name of the system is only 'acrolein', AM1 semiempirical hamilonian were applied for the acrolein molecule with MOPAC software. You can observe that is the only line where the 'HOF' column have no zero value, which means Heat of formation, a termochemical property that MOPAC always calculate. Our ORCA output file is from a Hartree-Fock with 6-311g* calculation of the acrolein molecule. in the GAUSSIAN the calculations were done with a DFT functional B3LYP using 6-31g* basis set. 
 And, finally, for GAMESS package the acrolein calculations were performed with Hartree-Fock 6-311g, as for ORCA. 
@@ -56,22 +56,24 @@ From a ideal donor, the stabilization energy of a system to receive all electron
 ## Local Descriptors
 Now, we will analyse and interpret the calculated local descriptors, which are quantities that are assigned to a point in the three-dimensional space. There are two common ways of representing the local descriptors for molecules, which are implemented in PRIMoRDiA. The first is the condensed to atom, where the values are assigned for each atom and are outputted as a list. All entries of the input file  produce a '.lrd ', specifically for FOA methods (option 1 in the input file) the files suffix 'FOA.lrd'. Thus, we must have four of these files in our directory, as we can verify using 'ls' command in Linux terminal. like in the image below
 
-![list_lrd](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T1_img6.png))
+![list_lrd](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T1_img6.png)
 
 There are plenty information here to explore in these files, fourteen local descriptors assigned for the eight atoms of the molecule for each entry in the PRIMoRDiA input file. You can start by opening one of those files, such as acroleinFOA.lrd and copying it iformation to a LibreOffice Calc sheet ( or Excel ), as shown in the figure below. 
 
-![img7](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T1_img7.png))
+![img7](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T1_img7.png)
 
-![img8](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T1_img8.png))
+![img8](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T1_img8.png)
 
-![img9](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T1_img9.png))
+![img9](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T1_img9.png)
 
-![img10](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T1_img10.png))
+![img10](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T1_img10.png)
 
-![img11](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T1_img11.png))
+![img11](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T1_img11.png)
 
-![img12](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T1_img12.png))
+![img12](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T1_img12.png)
 
-![img13](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T1_img13.png))
+![img13](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T1_img13.png)
 
-![img14](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T1_img14.png))
+![img14](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T1_img14.png)  
+
+
