@@ -78,15 +78,29 @@ The other representation type is the volumetric, where the generated cube files 
 
 ![img9](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T1_img8.png)
 
+Now, you can open all cube files using Pymol with the following command 
 
+`pymol *cube`
+
+Within Pymol interface you can load the geometrical infomation of the acrolein in modify some visualization parameters to enhance your final image. In the next images there instructions to generate the scalar fields for the same reactivity descriptors that we already analyse with the condensed to atom representation. In the figure bellow, you can follow the instructions of how to open the acrolein.xyz file and set some visualization parameters.  
 
 ![img10](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T1_img10.png)
 
+We strongly recommend that you make the basic Pymol [tutorials](https://pymol.org/dokuwiki/doku.php?id=tutorials), specially if you wish to use it to generate you scientific figures, as we already done several times in our publications. The next steps consist in generate the volume rendering in Pymol, a object that represents graphically the scalar field in the three-dimensional space, by means of assigning to each [voxel](https://en.wikipedia.org/wiki/Voxel) of a certain value a color and a opacity. The opacity is a important feature, as you need to define at least two levels, each one with a different color. If these two or more levels have the same opacity only the most close to the edges of the grid limits will appear. 
+
+As indicated in the figure below, start clicking at the 'a' in the object referred to the cube file loaded in the Pymol, click in 'volume' followed by 'default'
+
 ![img11](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T1_img11.png)
+
+This commands must produce the volume rendering default for the EAS descriptor for the acrolein calculated with AM1 in MOPAC, as shown above, and the same can be done for NAS, following the instructions in the below figure to change the colors and opacities values, as well add more levels to renderig.
 
 ![img12](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T1_img12.png)
 
+
+
 ![img13](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T1_img13.png)
+
+
 
 ![img14](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T1_img14.png)  
 
