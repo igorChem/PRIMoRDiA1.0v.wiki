@@ -48,6 +48,7 @@ The result should be as shown in the figure below
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T2_img3.png)
 
 Now, lets go render the volumes as taught in the first tutorial. 
+In the below figure is shown the Electrophilic Attack Susceptibility calculated with finite differences and frozen orbital approximation. The benzene molecule is a very symmetric molecule and it is expected the their reactivity to be evenly distributed among its carbon atoms. When using FOA, this expected reactivity distribution is not show, as it takes the density of only the HOMO to estimate this descriptor. Due to the benzene molecular symmetry the frontier molecular orbitals are significantly degenerated and only one of them to represent the reactivity are not suffice, thus we can rely more in the finite differences approximation for such system. This makes the benzene a interesting molecule to exemplify finite differences as it is one of the few examples where it is worthy to spend computational resources choosing this method instead of the frozen orbital. 
 
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T2_img4.png)
