@@ -47,6 +47,9 @@ The result should be as shown in the figure below
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T2_img3.png)
 
+Now, lets go render the volumes as taught in the first tutorial. 
+
+
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T2_img4.png)
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T2_img5.png)
@@ -58,3 +61,9 @@ The result should be as shown in the figure below
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T2_img7.png)
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T2_img8.png)
+
+![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T2_omg8.png)
+
+![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T2_img9.png)
+
+
