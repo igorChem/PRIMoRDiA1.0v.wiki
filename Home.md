@@ -2,8 +2,8 @@
 ![Logo](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/logo.png)
 
 
-This is the release of first stable version of PRIMoRDiA software Executable.
-In this development stage, we are keeping provisionally the source code closed,until license details and academic publication process completion.
+This is the release of first stable version of PRIMoRDiA software.
+
 
 In the wiki pages we will concentrate on usage examples and more complex tutorials. For theory and complete description of the software usage and requirements, see the [userguide](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/userguide/userguide.pdf).  
 
@@ -19,6 +19,17 @@ Thus there are no installation process needed as you can execute the application
 `echo "alias primordia='/home/user/path/to/executable/PRIMoRDiA1.0v/PRIMoRDiA_1.0v_LINUX64 '" > ~/.bashrc`
 
 Some problems may occur in the application execution if you do not have missing shared libraries. The execution error must point the missing library, as the openMP for instance, and you can fixed the problem installing the libraries. Other errors we asked to be reported in the [issues](https://github.com/igorChem/PRIMoRDiA1.0v/issues) page of the present repository. 
+
+# Compilation with CMAKE
+
+You can compile and built PRIMoRDiA source code very easily using CMake. 
+Besides the compilers and Cmake installation, PRIMoRDiA requies Eigen 3 headers and openMP shared libraries.
+In Linux ubuntu/debian system, you can use the follow commands
+
+> sudo apt install libeigen3
+> cd ~/PRIMoRDiA1.0v
+> cmake . 
+> make 
 
 # General Usage 
 
