@@ -92,7 +92,7 @@ As indicated in the figure below, start clicking at the 'a' in the object referr
 
 ![img11](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T1_img11.png)
 
-This commands must produce the volume rendering default for the EAS descriptor for the acrolein calculated with AM1 in MOPAC, as shown above, and the same can be done for NAS, following the instructions in the below figure to change the colors and opacities values, as well add more levels to renderig.
+This commands must produce the volume rendering default for the EAS descriptor for the acrolein calculated with AM1 in MOPAC, as shown above, and the same can be done for NAS, following the instructions in the below figure to change the colours and opacities values, as well add more levels to rendering.
 
 ![img12](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T1_img12.png)
 
@@ -104,4 +104,5 @@ This commands must produce the volume rendering default for the EAS descriptor f
 
 ![img14](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T1_img14.png)  
 
+After that sequence of instruction I believe that you can explore well all the results of PRIMoRDiA calculations using Pymol and the analysis of the numerical results. Go and try with you own systems, follow the other tutorials, read our [userguide](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/userguide/userguide.pdf), and let I know what you think about the tutorial and any other issues. 
 
