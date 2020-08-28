@@ -26,12 +26,14 @@ You can compile and built PRIMoRDiA source code very easily using CMake.
 Besides the compilers and Cmake installation, PRIMoRDiA requies Eigen 3 headers and openMP shared libraries.
 In Linux ubuntu/debian system, you can use the follow commands
 
-> sudo apt install libeigen3
-> cd ~/PRIMoRDiA1.0v
-> cmake . 
-> make 
+```
+sudo apt install libeigen3 
+cd ~/PRIMoRDiA1.0v 
+cmake .  
+make  
+```
 
-# General Usage 
+# General Usage
 
 The application requires at least one mandatory flag indicating the type of run, some positional arguments and other optional flags and arguments that can be set in any order. In the code below we present a example with the "-f" flag indicating that a input file is provided with the options for the main function of PRIMoRDiA executable, that are the Reactivity Descriptor calculation. After the main flag "-f", the name of input file must to be provided, i.e., is a **positional argument**. The flag "-np" stands for the maximum number of virtual threads allowed to be used, that is provided as an integer after that flag. The "-log" and "-verbose" are optional flags that can be positioned in any order after the main arguments. 
 
