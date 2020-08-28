@@ -53,9 +53,15 @@ In the below figure is shown the Electrophilic Attack Susceptibility calculated 
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T2_img4.png)
 
+In the image below is showed the Nucleophilic Attack Susceptibility (NAS), with the iso-values and opacities used to render the volume. You can change the colours and create more iso-levels, giving to each a colour and opacity. Have fun!
+
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T2_img5.png)
 
+In the image below, the NAS rendered volume was saved in a png file, as already shown in the first tutorial. 
+
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T2_img5-1.png)
+
+
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T2_img6.png)
 
