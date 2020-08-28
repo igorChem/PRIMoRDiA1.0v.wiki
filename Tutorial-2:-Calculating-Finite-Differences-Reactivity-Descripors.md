@@ -61,16 +61,21 @@ In the image below, the NAS rendered volume was saved in a png file, as already 
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T2_img5-1.png)
 
-
+Do the same for the other cube file objects!!
+One interesting is the multiphilicity, that is the result of the multiplication of the total electrophilcitiy ( the global descriptor ) with the netphilicitiy (named in the files as Dual descriptor). In figure below we show such descriptor calculated with the finite differences. Some of the local descriptors have two phases, as the molecular orbitals that can be produced by PRIMoRDiA as well, and for the visualization in Pymol is required two cube files, one where you will render the positive phase and the other that you will render the negative. Using this strategy you can make a full visualization of this such type of descriptor. For these descriptors, PRIMoRDiA always output two identical cube files with different names to be loaded in Pymol.
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T2_img6.png)
 
+In the next figure is shown the multiphilic descriptor calculate using FOA. 
+
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T2_img7.png)
+
+The local hardness calculated here were the Fukui potential (mepFukui keyword in the input) for the FOA, and the electron-electron interaction part of the molecular electrostatic potential  ( mepEE keyword in the input file) for FD. In the below figure we can see rendered the local hardness for the benene molecule calculated with FOA, that localizes more its higher values in the same location of the EAS descriptor. 
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T2_img8.png)
 
+In the next figure, the benzene local hardness calculated with FD is presented, showing the ring core as the most hardest part of the molecule. meaning that this location concentrate the propensity of electrostatic interactions.
+
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T2_omg8.png)
 
-![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T2_img9.png)
-
-
+Now, if you want to go deep in these theoretical quantities, you can analyses all the other descriptors, try to reproduce literature results or run with your molecules. The [userguide](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/userguide/userguide.pdf) provides a suffice theoretical background and the main references of such rich area of chemistry. 
