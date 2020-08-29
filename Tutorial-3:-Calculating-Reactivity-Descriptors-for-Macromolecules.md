@@ -1,3 +1,13 @@
+PRIMoRDiA was developed to make available a tool to easily explore the reactivity, and other electronic properties, of large molecular systems. In this tutorial we will cover the main features that PRIMoRDiA provide to the user, exemplifying the calculation and analysis of the reactivity descriptors for a polypeptide. Completing this tutorial you will:
+
+1. Calculate the band reactivity descriptors using the two exclusively implemented methods in PRIMoRDiA.
+2. Produce the reactivity descriptors condensed to the amino-acid residues of the polypeptide.
+3. Produce reactivity maps from the condensed reactivity descriptors written in PDB format.
+4. Produde reactivity maps using volumetric representation having a powerful controlling of the iso-surfaces properties, saving the figures in high-quality.
+5. Produce this reactivity maps with volumetric representation using a restrict box dimensions, where you can have very fine granularity of your grid without loosing performance.
+
+You can repeat this tutorial with you interest protein/enzymatic system. Read our recent publications where we employ the reactivity descriptors for biological relevant structures.
+
 
 
 # Creating input and running
