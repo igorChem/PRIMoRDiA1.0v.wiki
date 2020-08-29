@@ -58,7 +58,13 @@ The global descriptors are not relevant for macromolecules as for common organic
 
 ## Local Descriptors condensed to atoms and residues
 
+In the tutorial 1 and tutorial 2 we already discussed some of the interpretation of local reactivity condensed to atoms for small molecules. In this run type option for macromolecules these descriptors are outputted as well. In the figure below you can observe the local descriptors condensed to atom for the TRP-cage molecule from the electronic structure calculated in mopac with the PM7 semiempirical Hamiltonian.
+
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T3_img2.png)
+
+The main difference of these descriptors in comparison from what you already analyzed in the first tutorial is the calculation procedure of the Frozen Orbital Approximation, that for EAS and NAS considered up to 10 occupied molecular orbitals and 10 molecular orbitals, with a energy difference from HOMO-LUMO up to 1 electron Volt(eV). For the results showed in the above image, these molecular orbital  combination were estimated like the total electronic density, for more theoretical details read our userguide. These calculations of EAS and NAS affects on the other local reactivity descriptors, with some exceptions that depends on the mathematical definition of each one. 
+
+In the below figure these results are from the 
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T3_img3.png)
 
