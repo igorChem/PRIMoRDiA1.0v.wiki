@@ -18,8 +18,33 @@ You can repeat this tutorial with you interest protein/enzymatic system. Read ou
 In this tutorial we will use the mopac output files for the PM7 semiempirical Hamiltonin calculation of the TRP-cage, that are in [tutorial_3](https://github.com/igorChem/PRIMoRDiA1.0v/tree/master/data_test/tutorials/tutorial_3), in a tar.gz file. Unzip the file, which in the Linux terminal can be done using 
 `tar xfz 2jof_qm.tar.gz `
 
-There are two '.aux' files, one is a normal SCF single point (2jof_PM7.aux) and the other that was calculated with the linear scaling algorithm MOZYME (2jof_mozymepm7.aux), which accelerates the SCF convergence for very large systems through approximations and a Localized Molecular Orbital scheme. To generate the input you can use the PRIMoRDiA with the '-input' flag, as already mentioned in the first tutorial and the home page. Although, this is more useful when you have several files in your directory that you want to calculate with PRIMoRDiA.  
+There are two '.aux' files, one is a normal SCF single point (2jof_PM7.aux) and the other that was calculated with the linear scaling algorithm MOZYME (2jof_mozymepm7.aux), which accelerates the SCF convergence for very large systems through approximations and a Localized Molecular Orbital scheme. To generate the input you can use the PRIMoRDiA with the '-input' flag, as already mentioned in the first tutorial and the home page. Although, this is more useful when you have several files in your directory that you want to calculate with PRIMoRDiA. 
 
+To follow the tutorial more readily, just go and open the primordia.input file that already is in the folder. There are significant differences to the other inputs that we already used in the last tutorials. In the first line, the 'eband 1' is a global parameter for the software that modifies the calculations for the band reactivity descriptors, i.e., for the entries that used the option 3 of the reactivity descriptor calculation. Then, the arguments in each lines of the primordia.input are:
+
+1. The calculation option, in both entries case '3'
+2. Name of the output file
+3. Local hardness method keyword
+4. Grid granularity to be generated
+5. Maximum number of molecular orbitals to be considered in the band reactivity calculations
+6. Name of reference PDB file
+7. x-axis coordinate of box centre where the cube files will be generated
+8. y-axis coordinate of box centre where the cube files will be generated
+9. z-axis coordinate of box centre where the cube files will be generated
+10. Size of the box side.
+11. keyword specifying the band reactivity descriptors method
+
+As you cab observe, there are many more parameters to control in the calculation of this option. A pdb files is required for the reactivity descriptor output in PDB format, and the three dimensional coordinates and size of the cube grid. For macromolecules, the calculation of the scalar field with a granularity of between 40-60 can result in a poor volumetric render of the iso-surface shapes. A larger granularity would make sharply increase the computational time, as the points in space where the descriptors are evaluate scale exponentially with the grid granularity. Thus, PRIMoRDiA provide a way of input these coordinates to generate a limited box in your structure where a low granularity will be suffice to depict well the iso-surfaces shape details. 
+
+You can still calculate for all structure, just keep all the 7-10 arguments with zero value and automatically PRIMoRDiA will generate the cube dimensions that cover the entire structure. If you want to define a box but do not know where to place it, you can run the calculaions firstly with the fourth argument set to zero, to do not perform the scalar field calculations. Then, you can produce the reactivity maps from the descriptors outputted in PDB format, as will be showed in this tutorial. With this reactivity maps you can localize where you want to place the centre of you cube and which size. In our experience with enzymes of more than thousand of atoms, the reactivity maps from the condensed descriptors provide a very good visualization in comparison with the volume rendering with such atoms involved in a figure.     
+
+In the last line argument for this option you can find 'BD', which stands for band density and 'EW', that is the keyword for Energy-Weighted method of calculation. In this tutorial, as can be observed from the input file, these two methods will be calculated. 
+
+Finally. lets run the calculations with the following command
+
+```
+computer$user:~/path/to/PRIMoRDiA/PRIMoRDiA1.0v_LINUX64 -f primordia.input 
+```
 
 # Results analysis 
 
