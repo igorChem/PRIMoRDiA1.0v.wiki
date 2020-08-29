@@ -15,6 +15,12 @@ You can repeat this tutorial with you interest protein/enzymatic system. Read ou
 
 # Creating input and running
 
+In this tutorial we will use the mopac output files for the PM7 semiempirical Hamiltonin calculation of the TRP-cage, that are in [tutorial_3](https://github.com/igorChem/PRIMoRDiA1.0v/tree/master/data_test/tutorials/tutorial_3), in a tar.gz file. Unzip the file, which in the Linux terminal can be done using 
+`tar xfz 2jof_qm.tar.gz `
+
+There are two '.aux' files, one is a normal SCF single point (2jof_PM7.aux) and the other that was calculated with the linear scaling algorithm MOZYME (2jof_mozymepm7.aux), which accelerates the SCF convergence for very large systems through approximations and a Localized Molecular Orbital scheme. To generate the input you can use the PRIMoRDiA with the '-input' flag, as already mentioned in the first tutorial and the home page. Although, this is more useful when you have several files in your directory that you want to calculate with PRIMoRDiA.  
+
+
 # Results analysis 
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T3_img1.png)
