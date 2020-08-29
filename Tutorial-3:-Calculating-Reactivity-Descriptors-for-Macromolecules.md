@@ -8,6 +8,9 @@ PRIMoRDiA was developed to make available a tool to easily explore the reactivit
 
 You can repeat this tutorial with you interest protein/enzymatic system. Read our recent publications where we employ the reactivity descriptors for biological relevant structures.
 
+1. Grillo, I. B., Urquiza‐Carvalho, G. A., Chaves, E. J. F., & Rocha, G. B. (2020). Semiempirical methods do Fukui functions: Unlocking a modeling framework for biosystems. Journal of Computational Chemistry, 41(9), 862-873.
+
+2. Grillo, I. B., Urquiza-Carvalho, G. A., Bachega, J. F. R., & Rocha, G. B. (2020). Elucidating Enzymatic Catalysis Using Fast Quantum Chemical Descriptors. Journal of Chemical Information and Modeling, 60(2), 578-591.
 
 
 # Creating input and running
