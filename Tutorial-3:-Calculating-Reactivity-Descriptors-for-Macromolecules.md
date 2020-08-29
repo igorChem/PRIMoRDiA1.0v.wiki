@@ -46,9 +46,15 @@ Finally. lets run the calculations with the following command
 computer$user:~/path/to/PRIMoRDiA/PRIMoRDiA1.0v_LINUX64 -f primordia.input 
 ```
 
+The program should finish its execution without errors and output several files, cube files, folder with PDBs for each local quantity, tables with the condensed descriptors, by atom and residues and the global descriptors. Let us analyze these results in the next section. 
+
 # Results analysis 
 
+You can begin opening the primordia.global file, select all, copy and paste in a spreadsheet, like in the image below
+
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T3_img1.png)
+
+The global descriptors are not relevant for macromolecules as for common organic molecules, because the main interaction occur in particular locations of the system and global electron transference involving these systems in general are not analyzed to estimate the reaction propensity with another species.  Although, these quantities are required in the calculation of some local descriptors that can be used to make intermolecular comparison with homologous systems. Also, this global properties always can be used to provide a quality measure of the SCF procedure.
 
 ## Local Descriptors condensed to atoms and residues
 
