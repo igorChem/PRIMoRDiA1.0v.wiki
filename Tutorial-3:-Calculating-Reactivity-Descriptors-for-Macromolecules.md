@@ -155,9 +155,15 @@ This sometimes can be useful to highlight the locations in your macromolecular s
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T3_img20.png)
 
+
+In the figure below you can observe the results of three methods of local hardness with this graphical representation in high quality. 
+
+In this tutorial we showed how the descriptors that only can be produced with PRIMoRDiA can be graphically represented for biological relevant macromolecules. There a plenty information that can be explored. parameters in the reactivity calculations that can be set and graphical visualization tools that each molecular visualization package have. Thus, this is only a sample of what can be done
+
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T3_img21.png)
 
-![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T3_img22.png)
+In this tutorial we showed how the descriptors that only can be produced with PRIMoRDiA can be graphically represented for biological relevant macromolecules. There a plenty information that can be explored. parameters in the reactivity calculations that can be set and graphical visualization tools that each molecular visualization package have. Thus, this is only a sample of what can be done with PRIMoRDiA results. Any issue or suggestion, let us know.
+
 
 
 
