@@ -114,10 +114,9 @@ You can set any number of iso-surfaces, just remember to set at least two and gi
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T3_img8.png)
 
+In the next figures is shown how to generate and save high quality images in pymol, repeating this process for the results from PM7-mozyme that are defined in a reduced cube grid.  
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T3_img9.png)
-
-
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T3_img10.png)
 
