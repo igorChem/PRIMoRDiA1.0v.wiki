@@ -21,13 +21,13 @@ The '-ed' flag indicates for the program that the run type is the generation of 
 ```
 ~/path/to/PRIMoRDiA/PRIMoRDiA_1.0v_LINUX64 -mo acrolein.out 40 20 orca 
 ```
-The program should finish the calculation well, outputting the cube files. Open the cube files in pymol using the following command
+The program should finish the calculation well, outputting the cube files. Open the cube files in Pymol using the following command
 
 ```
 pymol *.cube
 ```
 
-Thei pymol interface should open in your desktop
+The Pymol interface should open in your desktop as in the below figure. Follow the instructions in the follwoing figures to produce the visualization of these cube files. More details about these rendering process in Pymol can be found in the other tutorials.
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T4_img1.png)
 
