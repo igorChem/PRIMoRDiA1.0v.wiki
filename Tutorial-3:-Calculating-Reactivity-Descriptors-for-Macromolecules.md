@@ -133,9 +133,21 @@ In the next figures is shown how to generate and save high quality images in pym
 
 ## Reactivity Maps in Pymol from condensed descriptors
 
+Now, you will learn how to produce reactivity maps for large macromolecules from the condensed to atoms reactivity descriptors. PRIMoRDiA generates a PDB file for each local descriptor, writing the values for each atom in the b-factor column. The calculations performed in this tutorial should have produced two folder corresponding to the entries in the primordia.input. Enter in the 2jof_PM7_PDB_RD folder and load all PDB files in pymol. You can do that in the Linux command line using 
+
+```
+pymol *.pdb
+```
+
+The pymol graphical interface should open, and you can set your visualization parameters. In the figure below is shown how to set the color of each atoms based on the value in the b-column factor. 
+
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T3_img16.png)
 
+The cartoon representation can be changes as function of this values as showed in the figure below
+
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T3_img17.png)
+
+This sometimes can be useful to highlight the locations in your macromolecular systems where the descriptor presents its higher values. Follow the instructions in the next figures to produce high quality images.
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T3_img18.png)
 
