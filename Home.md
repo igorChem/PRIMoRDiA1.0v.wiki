@@ -48,5 +48,12 @@ The flag that must to be set after the executable name is "-input", as the "-op"
 
 This command above will generate a file with the basic structure of a input file required for the reactivity descriptors evaluation by PRIMoRDiA software for the mopac output files found on the current directory, like in the [example from turotial 1](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/tutorial_1/primordia.input). The run option 1, indicated by the integer provided after the flag "-op" indicates that the RD calculations for these files must be performed with the frozen orbital approximation, a type of calculation, in the userguide more details about the methods and theory can be found. 
 
+# Tutorials
 
+In the other pages of this Wiki is provided some basic tutorials. Running PRIMoRDiA is a very simple task, although the results visualization in graphical packages can be complex tasks as the volume of results produce by PRIMoRDiA can be very large in some cases. Thus the tutorials are a invite to the user to discuss the meaning of these theoretical quantities and show to him examples of how to transform they in useful chemical information.
+
+1. [Tutorial 1](https://github.com/igorChem/PRIMoRDiA1.0v/wiki/Tutorial-1:-Calculating-Frozen-Orbital-Reactivity-Descriptors): Frozen Orbital Method calculations
+2. [Tutorial 2](https://github.com/igorChem/PRIMoRDiA1.0v/wiki/Tutorial-2:-Calculating-Finite-Differences-Reactivity-Descripors): Finite Differences Method calculations
+3. [Tutorial 3](https://github.com/igorChem/PRIMoRDiA1.0v/wiki/Tutorial-3:-Calculating-Reactivity-Descriptors-for-Macromolecules): Band Reactivity Descriptors
+4. [tutorial 4](https://github.com/igorChem/PRIMoRDiA1.0v/wiki/Tutorial-4:-Electron-Density-and-Molecular-Orbitals-Generation: Electron Density and Molecular Orbital generation)
 
