@@ -54,6 +54,6 @@ In the other pages of this Wiki is provided some basic tutorials. Running PRIMoR
 
 1. [Tutorial 1](https://github.com/igorChem/PRIMoRDiA1.0v/wiki/Tutorial-1:-Calculating-Frozen-Orbital-Reactivity-Descriptors): Frozen Orbital Method calculations
 2. [Tutorial 2](https://github.com/igorChem/PRIMoRDiA1.0v/wiki/Tutorial-2:-Calculating-Finite-Differences-Reactivity-Descripors): Finite Differences Method calculations
-3. [Tutorial 3](https://github.com/igorChem/PRIMoRDiA1.0v/wiki/Tutorial-3:-Calculating-Reactivity-Descriptors-for-Macromolecules): Band Reactivity Descriptors
-4. [tutorial 4](https://github.com/igorChem/PRIMoRDiA1.0v/wiki/Tutorial-4:-Electron-Density-and-Molecular-Orbitals-Generation: Electron Density and Molecular Orbital generation)
+3. [Tutorial 3](https://github.com/igorChem/PRIMoRDiA1.0v/wiki/Tutorial-3:-Calculating-Reactivity-Descriptors-for-Macromolecules): Band Reactivity Descriptors)
+4. [Tutorial 4](https://github.com/igorChem/PRIMoRDiA1.0v/wiki/Tutorial-4:-Electron-Density-and-Molecular-Orbitals-Generation: Electron Density and Molecular Orbital generation)
 
