@@ -64,25 +64,60 @@ In the tutorial 1 and tutorial 2 we already discussed some of the interpretation
 
 The main difference of these descriptors in comparison from what you already analyzed in the first tutorial is the calculation procedure of the Frozen Orbital Approximation, that for EAS and NAS considered up to 10 occupied molecular orbitals and 10 molecular orbitals, with a energy difference from HOMO-LUMO up to 1 electron Volt(eV). For the results showed in the above image, these molecular orbital  combination were estimated like the total electronic density, for more theoretical details read our userguide. These calculations of EAS and NAS affects on the other local reactivity descriptors, with some exceptions that depends on the mathematical definition of each one. 
 
-In the below figure these results are from the 
+In the below figure you can observe the condensed to atom results from the mozyme QM output using the energy-weighted method to calculate the descriptors. These two figures are cropped, showing the values only for the first twenty-seven atoms of the TRP-cage molecule, that have 304. You can wonder that this type of representation is unreliable for large molecules, and gets worse for entire enzymatic systems. Even though, PRIMoRDiA output such type of data for macromolecules, which can feed machine learning algorithms. Our implemented solution for a practical analysis of the condensed to atom quantities are showed in the last part of this tutorial, providing the most powerful tool of visualization of very large molecules that can be extracted from the PRIMoRDiA results in the present version. 
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T3_img3.png)
+
+Although, the condensed quantities in this format can be useful when these values are assigned to each residue of the biological polymer, as these protein/DNA-like molecular systems are written in PDB files. Thus, PRIMoRDiA outputs files with suffix  'residues.lrd', where the prefix is the name of the PDB file provided in the input arguments. If you used the same PDB file for different entries of the input file, the 'residues.lrd' files will be differentiated by '#' plus a integer. as should be the case of the run results that we are analyzing. In the figure below you can observe a exemple of such file produced by PRIMoRDiA, the 2jof_residues.lrd
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T3_img4.png)
 
 
 ## Reactivity Maps in Pymol from Cube files
 
+The reactivity descriptors calculated for the two entries were produced as '.cube' files, which you can render the volumetric visualization of such local functions. As we already done in the previous tutorials, open this files in pymol with the following command
+
+```
+pymol *cube
+```
+The pymol graphical interface must open with the cube files loaded. To enhance you visualization you can alter quality in the display menu and other parameters. Here, we also applied this commands in the pymol interface 
+
+```
+load 2jof.pdb 
+show lines
+```
+
+These commands will load the PDB structure information and should be alike which is shown in the figure below
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T3_img5.png)
 
+To render the iso-values of the reactivity descriptors you can follow the instructions of the first tutorial, but in this one you will learn to manipulate this objects thorugh the pymol command interface, where you have a greater control of the final image. In the figure below is show the command to create the volume from the 2jof_EASFOA cube object 
+
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T3_img6.png)
+
+The first argument is the pymol function to create the volume object, the second is the name of the object that you are creating. After that, is required a comma and the name of the cube object where to render the scalar field iso-surfaces. This command only create the volume object, you must still set the iso-surfaces you want to render. In the figure below is showed the command to run in pymol command line
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T3_img7.png)
 
+Each argument in that line as explained in the list below
+
+1. volume_color: pymol command to crate and change all about the iso-surfaces
+2. eas_foa_vol: volume object created before in this tutorial
+3. 0.001: the first iso-value setted
+4. cyan: the colour name of the first iso-surface
+5. 0.02: opacity of the first iso-surface
+6. 0.005: the second iso-value 
+7. blue: colour name of the second iso-surface
+8. 0.05: opacity of the second iso-value
+
+You can set any number of iso-surfaces, just remember to set at least two and give the greater opacity to the iso-surface with the greater value. The result of this command shoulf be the one showed in the below figure. We have set the background color to white to enhance the visualization. Follow the instructions on the figure to change the visualization of the residues where the iso-surfaces appears. 
+
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T3_img8.png)
 
+
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T3_img9.png)
+
+
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T3_img10.png)
 
