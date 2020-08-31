@@ -10,13 +10,13 @@ This tutorial is very short due to the simplicity to run in PRIMoRDiA and that t
 
 # Total electron density and Molecular Orbital calculation
 
-The total electron density and molecular orbitals can be calculated from the quantum chemistry packages outputs supported by PRIMoRDiA. In this tutorial you will calculate the total electron density of the acrolein anion (-1) molecule  calculated with B3LYP DFT functional using ORCA. In you terminal emulator, run the following command
+The total electron density and molecular orbitals can be calculated from the quantum chemistry packages outputs supported by PRIMoRDiA. In this tutorial, you will calculate the total electron density of the acrolein anion (-1) molecule calculated with B3LYP DFT functional using ORCA. In your terminal emulator, run the following command
 
 ```
 ~/path/to/PRIMoRDiA/PRIMoRDiA_1.0v_LINUX64 -ed acrolein_an.out 40 orca 
 ```
 
-The '-ed' flag indicates for the program that the run type is the generation of the total electron density cube file with grid granularity of 40 from a ORCA output. Now, use the following command to generate the cube files for the two phases of the 20th molecular orbital of acrolein molecule
+The '-ed' flag indicates for the program that the run-type is the generation of the total electron density cube file with a grid granularity of 40 from an ORCA output. Now, use the following command to generate the cube files for the two phases of the 20th molecular orbital of acrolein molecule
 
 ```
 ~/path/to/PRIMoRDiA/PRIMoRDiA_1.0v_LINUX64 -mo acrolein.out 40 20 orca 
@@ -27,7 +27,7 @@ The program should finish the calculation well, outputting the cube files. Open 
 pymol *.cube
 ```
 
-The Pymol interface should open in your desktop as in the below figure. Follow the instructions in the follwoing figures to produce the visualization of these cube files. More details about these rendering process in Pymol can be found in the other tutorials.
+The Pymol interface should open in your desktop as in the below figure. Follow the instructions in the following figures to produce the visualization of these cube files. More details about these rendering process in Pymol can be found in the other tutorials.
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/wiki_images/T4_img1.png)
 
