@@ -13,7 +13,7 @@ This tutorial is very short due to the simplicity to run in PRIMoRDiA and that t
 The total electron density and molecular orbitals can be calculated from the quantum chemistry packages outputs supported by PRIMoRDiA. In this tutorial, you will calculate the total electron density of the acrolein anion (-1) molecule calculated with B3LYP DFT functional using ORCA. In your terminal emulator, run the following command
 
 ```
-~/path/to/PRIMoRDiA/PRIMoRDiA_1.0v_LINUX64 -ed acrolein_an.out 40 orca 
+~/path/to/PRIMoRDiA/PRIMoRDiA_1.0v_LINUX64 -ed acrolein_orca_an.out 40 orca 
 ```
 
 The '-ed' flag indicates for the program that the run-type is the generation of the total electron density cube file with a grid granularity of 40 from an ORCA output. Now, use the following command to generate the cube files for the two phases of the 20th molecular orbital of acrolein molecule
