@@ -18,13 +18,13 @@ Thus there is no installation process needed as you can execute the application 
 
 `echo "alias primordia='/home/user/path/to/executable/PRIMoRDiA1.0v/PRIMoRDiA_1.0v_LINUX64 '" >> ~/.bashrc`
 
-Some problems may occur in the application execution if you do not have missing shared libraries. The execution error must point to the missing library, as the openMP for instance, and you can fix the problem installing the libraries. Other errors we asked to be reported in the [issues](https://github.com/igorChem/PRIMoRDiA1.0v/issues) page of the present repository. 
+Some problems may occur in the application execution if you do not have missing shared libraries. The execution error must point to the missing library, as the openMP for instance, and you can fix the problem by installing the libraries. Other errors we asked to be reported in the [issues](https://github.com/igorChem/PRIMoRDiA1.0v/issues) page of the present repository. 
 
 # Compilation with CMAKE
 
 You can compile and built PRIMoRDiA source code very easily using CMake. 
 Besides the compilers and Cmake installation, PRIMoRDiA requires Eigen 3 headers and openMP shared libraries.
-In Linux ubuntu/debian system, you can use the following commands
+In Linux ubuntu/debian system, you can use the following commands:
 
 ```
 sudo apt install libeigen3-dev
@@ -42,7 +42,7 @@ The application requires at least one mandatory flag indicating the type of run,
 # Creating Input to Calculate the Reactivity Descriptors
 
 One of the run options is made to automate the input generation from quantum chemistry packages output files in the current folder. 
-The flag that must be set after the executable name is "-input", as the "-op" indicating the calculation option, that varies from 1 up to 3, and "-p" flag indicating the Quantum Chemistry Package. These flags are the valid values that must be provided, the other has default values, such as "-grid", that is the cube resolution to be generated and has 0 as the default value, and "-lh" that indicates the local hardness method to be calculated and output in a cube file, with the default as "none". 
+The flag that must be set after the executable name is "-input", as the "-op" indicating the calculation option, that varies from 1 up to 3, and "-p" flag indicating the Quantum Chemistry Package. These flags are the valid values that must be provided, the other has default values, such as "-grid", which is the cube resolution to be generated and has 0 as the default value, and "-lh" that indicates the local hardness method to be calculated and output in a cube file, with the default as "none". 
 
 `computer@user:$ /path/to/PRIMoRDiA/PRIMoRDiA_1.0v_LINUX64 -input -op 1 -grid 40 -p mopac -lh LCP`
 
