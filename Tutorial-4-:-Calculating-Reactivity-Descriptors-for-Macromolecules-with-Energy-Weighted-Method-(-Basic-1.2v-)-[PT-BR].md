@@ -1,0 +1,1 @@
+Como calcular os descritores de reatividade para macromoléculas usando um dos nossos métodos de combinação de orbitais moleculares de fronteira.
