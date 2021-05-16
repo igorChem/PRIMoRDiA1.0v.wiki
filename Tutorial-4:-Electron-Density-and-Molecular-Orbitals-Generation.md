@@ -1,3 +1,7 @@
+
+The 1.0v files to complete this tutorial can be found here: https://github.com/igorChem/PRIMoRDiA1.0v/releases/tag/v1.0
+
+
 Besides the reactivity descriptors calculations, PRIMoRDiA provides some extra functionalities:
 
 1. Molecular Orbitals cube files generation
