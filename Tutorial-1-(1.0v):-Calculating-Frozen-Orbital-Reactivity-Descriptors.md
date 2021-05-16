@@ -1,3 +1,6 @@
+**This tutorial intends to work with the 1.0v, the first stable release on this repository.**
+
+
 The Frozen Orbital Approximation (FOA) is a calculation method for global and local descriptors that approximates some Conceptual Density Functional Theory derivatives using the frontier molecular orbitals. Specifically, these molecular orbitals are the Highest energy Occupied Molecular Orbital (HOMO) and the Lowest energy Unoccupied Molecular Orbital (LUMO). To calculate some global descriptors, such as electronic chemical potential and global hardness, the energy values of these molecular orbitals are used. The same is done for the Fukui functions, which are local reactivity descriptors, indicating regioselectivity. Such descriptors use the spatial distribution of the probability density described by these orbitals. 
 
 This approximation method is interesting because requires only one single point calculation for the system studies. Also, it brings the relationship with the resolved electronic structure of the system with its chemical reactivity. For more information about this calculation method, its limitations, and mathematical development, read the user guide. 
