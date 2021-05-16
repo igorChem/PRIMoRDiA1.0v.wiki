@@ -1,15 +1,18 @@
 # Welcome to the PRIMoRDiA1.0v wiki!
 ![Logo](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/logo.png)
 
-
 This is the release of the first stable version of PRIMoRDiA software.
-
 
 In the wiki pages, we will concentrate on usage examples and more complex tutorials. For theory and complete description of the software usage and requirements, see the [userguide](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/userguide/userguide.pdf).  
 
 PRIMoRDiA ( PRIMoRDiA Macromolecular Reactivity Descriptors Access ) is a shared memory parallel software
 written in C++ for post electronic structure calculations, that efficiently reads output files from most used quantum mechanics packages, storing molecular information and processing it to generate several descriptors to evaluate the global and local reactivity of molecular systems. PRIMoRDiA supports the main reactivity descriptors of the Conceptual Density Functional Theory, the most famous and used reactivity theory, which works from response variables of the electronic structure of the molecules, as also other electrostatics properties.
  
+# PRIMoRDiA 1,2v Important Update
+
+
+
+
 # Download and installation 
 
 This present repository can be cloned or downloaded as a zip file.
@@ -23,21 +26,23 @@ Some problems may occur in the application execution if you do not have missing 
 # Compilation with CMAKE
 
 You can compile and built PRIMoRDiA source code very easily using CMake. 
-Besides the compilers and Cmake installation, PRIMoRDiA requires Eigen 3 headers and openMP shared libraries.
+Besides the compilers (g++-8) and Cmake installation, PRIMoRDiA requires Eigen 3 headers and openMP shared libraries.
 In Linux ubuntu/debian system, you can use the following commands:
 
 ```
+sudo apt install g++-8
 sudo apt install libeigen3-dev
 cd ~/PRIMoRDiA1.0v 
 cmake .  
 make  
 ```
+**These pacakges can be easily found and installed in the linux debian/ubuntu based distro repos**
 
 # General Usage
 
-The application requires at least one mandatory flag indicating the type of run, some positional arguments, and other optional flags and arguments that can be set in any order. In the code below we present an example with the "-f" flag indicating that an input file is provided with the options for the main function of PRIMoRDiA executable, which is the Reactivity Descriptor calculation. After the main flag "-f", the name of the input file must be provided, i.e., is a **positional argument**. The flag "-np" stands for the maximum number of virtual threads allowed to be used, which is provided as an integer after that flag. The "-log" and "-verbose" are optional flags that can be positioned in any order after the main arguments. 
+The application requires at least one mandatory flag indicating the type of run, some positional arguments, and other optional flags and arguments that can be set in any order. In the code below we present an example with the "-f" flag indicating that an input file is provided with the options for the main function of PRIMoRDiA executable, which is the Reactivity Descriptor calculation. After the main flag "-f", the name of the input file must be provided, i.e., is a **positional argument**. The flag "-np" stands for the maximum number of virtual threads allowed to be used, which is provided as an integer after that flag. 
 
-`computer@user:$ /path/to/PRIMoRDiA/PRIMoRDiA_1.0v_LINUX64 -f input -np 4 -log -verbose`
+`computer@user:$ /path/to/PRIMoRDiA/PRIMoRDiA_1.0v_LINUX64 -f input -np 4 `
 
 # Creating Input to Calculate the Reactivity Descriptors
 
@@ -48,7 +53,7 @@ The flag that must be set after the executable name is "-input", as the "-op" in
 
 This command above will generate a file with the basic structure of an input file required for the reactivity descriptors evaluation by PRIMoRDiA software for the MOPAC output files found on the current directory, like in the [example from tutorial 1](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/tutorial_1/primordia.input). The run option 1, indicated by the integer provided after the flag "-op" indicates that the RD calculations for these files must be performed with the frozen orbital approximation, a type of calculation, in the user guide more details about the methods and theory can be found. 
 
-# Tutorials
+# Tutorials for 1.0v 
 
 The following links present four basic tutorials on PRIMoRDiA usage. Running PRIMoRDiA is a very simple task, although the visualization of the results in graphical packages can become a complex task as the volume of results produced by PRIMoRDiA increases. Thus, the tutorials are an invitation to users to discuss the meaning of these theoretical quantities and understand how to transform them into useful chemical information.
 
