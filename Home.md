@@ -11,9 +11,10 @@ written in C++ for post electronic structure calculations, that efficiently read
  
 # PRIMoRDiA 1.2v Important Update
 
-Now is time to improve several functionalities and usability of our software.
-In this new release we bring a new and more complete input file structure and a series of new scripts outputted by the software to aid in the visualization and interpretation of the calculates properties. 
+Now, is time to improve several functionalities and usability of our software.
+In this new release we bring a new and more complete input file structure and a series of new scripts outputted by the software to aid in the visualization and interpretation of the calculates properties. The first version becomes deprecated, but still can be retrieved using the release tag [1.0v](https://github.com/igorChem/PRIMoRDiA1.0v/releases/tag/v1.0)
 
+We will have a series of new tutorials, some of them very similar to the first ones, but shorter because now the results will be processed more automatically with scripts for Pymol and R package. We also will show new functionalities, like analysis a chemical reaction calculating the frames of a reaction path, and making all statistical treatment. 
 
 # Download and installation 
 
