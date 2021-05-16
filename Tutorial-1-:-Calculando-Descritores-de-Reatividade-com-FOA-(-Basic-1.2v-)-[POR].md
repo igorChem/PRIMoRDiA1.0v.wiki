@@ -1,0 +1,1 @@
+Nesse tutoriall vamos demonstrar como utilizar o programa para obter os descritores de reatividade usando as informações dos orbitais moléculares de fronteira. 
