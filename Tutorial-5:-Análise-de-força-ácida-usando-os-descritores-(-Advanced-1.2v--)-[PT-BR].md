@@ -1,0 +1,1 @@
+Exemplo prático do uso dos descritores em um problema clássica de modelagem molecular.
