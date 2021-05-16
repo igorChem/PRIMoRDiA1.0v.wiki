@@ -1,0 +1,1 @@
+How using the program to obtain the descriptors for macromolecules using one of our methods of combining the molecular orbitals.
