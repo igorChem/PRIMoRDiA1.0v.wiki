@@ -1,3 +1,5 @@
+**This tutorial intends to work with the 1.0v, the first stable release on this repository.**
+
 PRIMoRDiA was developed to make available a tool to explore easily the reactivity, and other electronic properties, of large molecular systems. In this tutorial we will cover the key features that PRIMoRDiA provide to the user, exemplifying the calculation and analysis of the reactivity descriptors for a polypeptide. Completing this tutorial you will:
 
 1. Calculate the band reactivity descriptors using the two implemented methods in PRIMoRDiA.
