@@ -57,8 +57,12 @@ This command above will generate a file with the basic structure of an input fil
 
 The following links present four basic tutorials on PRIMoRDiA usage. Running PRIMoRDiA is a very simple task, although the visualization of the results in graphical packages can become a complex task as the volume of results produced by PRIMoRDiA increases. Thus, the tutorials are an invitation to users to discuss the meaning of these theoretical quantities and understand how to transform them into useful chemical information.
 
-1. [Tutorial 1](https://github.com/igorChem/PRIMoRDiA1.0v/wiki/Tutorial-1:-Calculating-Frozen-Orbital-Reactivity-Descriptors): Frozen Orbital Method calculations
-2. [Tutorial 2](https://github.com/igorChem/PRIMoRDiA1.0v/wiki/Tutorial-2:-Calculating-Finite-Differences-Reactivity-Descripors): Finite Differences Method calculations
-3. [Tutorial 3](https://github.com/igorChem/PRIMoRDiA1.0v/wiki/Tutorial-3:-Calculating-Reactivity-Descriptors-for-Macromolecules): Band Reactivity Descriptors
-4. [Tutorial 4](https://github.com/igorChem/PRIMoRDiA1.0v/wiki/Tutorial-4:-Electron-Density-and-Molecular-Orbitals-Generation): Electron Density and Molecular Orbital generation
+With the new release, the 1.0v is a deprecated version, although its tutorials still have relevant information about the descriptors and useful tips and instructions for the Pymol usage. 
+
+The 1.0v files to complete this tutorial can be found here: https://github.com/igorChem/PRIMoRDiA1.0v/releases/tag/v1.0
+
+1. [Tutorial 1](https://github.com/igorChem/PRIMoRDiA1.0v/wiki/Tutorial-1-(1.0v):-Calculating-Frozen-Orbital-Reactivity-Descriptors): Frozen Orbital Method calculations
+2. [Tutorial 2](https://github.com/igorChem/PRIMoRDiA1.0v/wiki/Tutorial-2-(1.0v):-Calculating-Finite-Differences-Reactivity-Descripors): Finite Differences Method calculations
+3. [Tutorial 3](https://github.com/igorChem/PRIMoRDiA1.0v/wiki/Tutorial-3-(1.0v):-Calculating-Reactivity-Descriptors-for-Macromolecules): Band Reactivity Descriptors
+4. [Tutorial 4](https://github.com/igorChem/PRIMoRDiA1.0v/wiki/Tutorial-4-(1.0v):-Electron-Density-and-Molecular-Orbitals-Generation): Electron Density and Molecular Orbital generation
 
