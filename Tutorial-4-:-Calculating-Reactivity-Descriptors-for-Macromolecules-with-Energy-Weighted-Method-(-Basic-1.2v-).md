@@ -1,0 +1,1 @@
+How to calculate the reactivity descriptors for macromolecules using one of our methods for combination of molecular orbitals.
