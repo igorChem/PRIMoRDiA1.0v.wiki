@@ -1,1 +1,0 @@
-Tudo o que é necessário saber sobre como produzir um arquivo de input válido para rodar o PRIMoRDiA.
