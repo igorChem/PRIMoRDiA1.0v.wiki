@@ -1,4 +1,9 @@
+In this tutorial, you will learn how to use PRIMoRDiA to obtain quantum chemical descriptors using the FOA calculation method for generic organic molecules. Also, we will cover here the basics of how to run the program and interpret the results that will be very important in the other tutorials. **Then, before you decide to follow any other tutorial in this page make sure to complete this one.**
+
+
 **This tutorial intends to work with the 1.0v, the first stable release on this repository.**
+
+_The 1.0V is obsolete now but this tutorial have interesting interpretation observations about the descriptors and tips and tricks of using Pymol graphical software_
 
 The 1.0v files to complete this tutorial can be found here: https://github.com/igorChem/PRIMoRDiA1.0v/releases/tag/v1.0
 
@@ -6,9 +11,6 @@ The 1.0v files to complete this tutorial can be found here: https://github.com/i
 The Frozen Orbital Approximation (FOA) is a calculation method for global and local descriptors that approximates some Conceptual Density Functional Theory derivatives using the frontier molecular orbitals. Specifically, these molecular orbitals are the Highest energy Occupied Molecular Orbital (HOMO) and the Lowest energy Unoccupied Molecular Orbital (LUMO). To calculate some global descriptors, such as electronic chemical potential and global hardness, the energy values of these molecular orbitals are used. The same is done for the Fukui functions, which are local reactivity descriptors, indicating regioselectivity. Such descriptors use the spatial distribution of the probability density described by these orbitals. 
 
 This approximation method is interesting because requires only one single point calculation for the system studies. Also, it brings the relationship with the resolved electronic structure of the system with its chemical reactivity. For more information about this calculation method, its limitations, and mathematical development, read the user guide. 
-
-In this tutorial, you will learn how to use PRIMoRDiA to obtain quantum chemical descriptors using the FOA calculation method for generic organic molecules. Also, we will cover here the basics of how to run the program and interpret the results that will be very important in the other tutorials. **Then, before you decide to follow any other tutorial in this page make sure to complete this one.**
-
 
 # Files required and running the program
 
