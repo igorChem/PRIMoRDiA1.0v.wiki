@@ -1,6 +1,6 @@
+**This tutorial intends to work with the 1.0v, the first stable release on this repository.**
 
-The 1.0v files to complete this tutorial can be found here: https://github.com/igorChem/PRIMoRDiA1.0v/releases/tag/v1.0
-
+_The 1.0V is obsolete now but this tutorial have interesting interpretation observations about the descriptors and tips and tricks of using Pymol graphical software. The 1.0v files to complete this tutorial can be found here: https://github.com/igorChem/PRIMoRDiA1.0v/releases/tag/v1.0._
 
 Besides the reactivity descriptors calculations, PRIMoRDiA provides some extra functionalities:
 
