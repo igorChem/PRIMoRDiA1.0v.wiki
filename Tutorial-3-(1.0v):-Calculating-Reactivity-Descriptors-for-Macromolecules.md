@@ -1,5 +1,7 @@
 **This tutorial intends to work with the 1.0v, the first stable release on this repository.**
 
+_The 1.0V is obsolete now but this tutorial have interesting interpretation observations about the descriptors and tips and tricks of using Pymol graphical software. The 1.0v files to complete this tutorial can be found here: https://github.com/igorChem/PRIMoRDiA1.0v/releases/tag/v1.0._
+
 PRIMoRDiA was developed to make available a tool to explore easily the reactivity, and other electronic properties, of large molecular systems. In this tutorial we will cover the key features that PRIMoRDiA provide to the user, exemplifying the calculation and analysis of the reactivity descriptors for a polypeptide. Completing this tutorial you will:
 
 1. Calculate the band reactivity descriptors using the two implemented methods in PRIMoRDiA.
