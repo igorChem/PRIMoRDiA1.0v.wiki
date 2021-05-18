@@ -1,7 +1,9 @@
-**This tutorial intends to work with the 1.0v, the first stable release on this repository.**
-
 In this second tutorial, you will perform the reactivity descriptors calculations using the finite difference method for a common organic molecule. 
 The most basics about how to prepare the calculations and run them in PRIMoRDiA already were covered in the first [tutorial](https://github.com/igorChem/PRIMoRDiA1.0v/wiki/Tutorial-1:-Calculating-Frozen-Orbital-Reactivity-Descriptors). This calculation method is a common way to approximate derivatives in the physical sciences. For the reactivity descriptors calculated by PRIMoRDiA, finite differences can be chosen to calculate the main global descriptors and the Fukui functions, that are required to calculate almost all other local reactivity descriptors. The mathematical development of all descriptors and their calculation details in each approximation type. 
+
+**This tutorial intends to work with the 1.0v, the first stable release on this repository.**
+
+_The 1.0V is obsolete now but this tutorial have interesting interpretation observations about the descriptors and tips and tricks of using Pymol graphical software. The 1.0v files to complete this tutorial can be found here: https://github.com/igorChem/PRIMoRDiA1.0v/releases/tag/v1.0._
 
 The fundamental characteristic of this calculation method is that require three single point Self-Consistent-Field calculations for the same molecular geometry, with three different charged states: 
 1. 'Neutral' charged state, the reference one that is which you want to depict the reactivity
