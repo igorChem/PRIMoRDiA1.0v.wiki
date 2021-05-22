@@ -60,8 +60,10 @@ A flag "-f" indica que o pŕoximo argumento é um arquivo de input formatada par
 
 ## Descritores Globais 
 
+
+
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial%201/tuto1_1_2_3.png)
-![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial%201/tuto1_1_2_5.png)
+
 
 ## Descritores Locais Condensados 
 
