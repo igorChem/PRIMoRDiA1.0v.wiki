@@ -25,6 +25,29 @@ Depois de executar esse comando vai aparecer no diretório dois arquivos novos: 
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial%201/tuto1_1_2_1.png)
 
+O que aconteceu foi que o programa listou os arquivos que tem a extensão compativel com a do MOPAC e criou o input baseado nas outras opções dadas ao programa. Esse comando é útil para quando há vários arquivos para serem calculados na pasta. Vamos entender as opções utilizadas juntamente com a flag
+
+* -op: é a flag para indicar a opção de cálculo que vai ser passada no próximo argumento
+* 1: é a opção de cálculo passada, ela indica que os descritores vão ser obtidos com FOA
+* -p: é flag que para indicar o programa de origem dos arquivos de saída
+* mopac: é a keyword que indica que o programa dos arquivos de saída na pasta vieram do pacote de química quântica MOPAC 
+* -lh: é a flag para indicar qual método de dureza local vai ser adotado para descritores volumétricos. Para os condensados, todos os métodos de dureza local disponíveis são calculados. 
+* LCP: método de dureza local requerido para a representação volumétrica. É a sigla de Local Chemical Potential. 
+* -grid: flag que serve para indicar o finura do grid para os resultados dos descritores em representação volumétrica. Quanto maior o valor, maior a resolução, mas também maior o custo computacional que escala na terceira potência. 
+
+Agora, para acomodar os arquivos do outros programas vamos editar o arquivo "primordia.input" para ficar como abaixo
+
+![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial%201/tuto1_1_2_2.png)
+
+Na primeira linha do input tem "#RT" seguido de "normal", que é a flag para indicar qual o Run Type ( tipo de cálculo ) e o tipo de cálculo. 
+Na segunda linha tem "#PR", flag para indicar que as próximas entradas na linha vão ser parâmetros para todos os cálculos feitos pelo PRIMoRDiA. O parâmetro "pymols" indica que queremos que o programa escreva scripts para automatizar a visualização dos resultados no Pymol, pacote gráfico para visualização e manipulação de sistemas moleculares. Todas as linhas no input que começarem com "#" não vão ser consideradas, ou seja, é possível escrever comentários começando a linha dessa forma.  Nas linhas que começarem com os inteiros, 1, 2 ou 3, serão consideradas para cálculo utilizando a opção correspondente. Na linha há argumentos posicionais/obrigatórios e argumentos não posicionais/opcionais.  
+
+Para executar o PRIMoRDiA é muito simples, a partir do nosso input criado e editado é só rodar o seguinte comando
+
+'/path/to/primordia/PRIMoRDiA_1_2_LINUX64 -f primordia.input'
+
+A flag "-f" indica que o pŕoximo argumento é um arquivo de input formatada para o programa, o arquivo de input pode ter qualquer nome e não é necessário que tenha a extensão ".input". Depois de rodar esse comando o programa de indicar o tempo total de execução. No mesmo diretório onde os dados e o input se encontram, vários novos arquivos de vários tipos devem aparecer. Vamos explicar eles a analisar na próxima parte do tutorial. 
+
 # Análise dos Resultados
 
 ## Descritores Globais 
