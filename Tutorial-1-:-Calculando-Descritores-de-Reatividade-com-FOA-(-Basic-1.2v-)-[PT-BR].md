@@ -73,7 +73,8 @@ A flag "-f" indica que o pŕoximo argumento é um arquivo de input formatada par
 
 ## Descritores Locais Volumétricos 
 
-![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial%201/tuto1_1_2_7.png)
+
+![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial%201/tuto_1_1_2_7.png)
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial%201/tuto1_1_2_8.png)
 
