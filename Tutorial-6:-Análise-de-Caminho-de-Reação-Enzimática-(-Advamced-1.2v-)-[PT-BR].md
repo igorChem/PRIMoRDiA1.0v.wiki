@@ -1,1 +1,0 @@
-Explorando a nova funcionalidade do programa de cálculo de descritores específicos para trajetória de reação química.
