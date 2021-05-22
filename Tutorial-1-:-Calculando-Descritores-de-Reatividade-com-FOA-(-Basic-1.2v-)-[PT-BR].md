@@ -15,6 +15,16 @@ Nesse tutorial vai ser demonstrado como calcular os descritores de reatividade/q
 
 # Arquivos, Input e Execução 
 
+Basicamente, o que o PRIMoRDiA faz é extrair as propriedades eletrónicas de arquivos de saída (outputs) de pacotes de métodos de química quântica, e com essas informações fazer o tratamento matemático necessário para obter os descritores de reatividade. Esses descritores podem ser globais, representando uma propriedade que vale para todo o sistema molecular considerado no cálculo quântico, ou descritores locais, que por sua vez descrevem tanto uma propriedade para um dado ponto no espaço tridimensional quanto para cada átomo. Os descritores locais para os átomos são chamados de condensados, onde a parte do resultado da função local calculada para os descritores é atribuída para os átomos individualmente, tornando essa quantidade ligada as cordeadas do núcleo desse átomo.
+
+Para exemplificar o funcionamento e uso do programa, a estrutura eletrónica da molécula de acroleína foi calculada nos quatro pacotes de química quântica que são suportados pelo PRIMoRDiA, GAMESS, MOPAC, ORCA e Gaussian, cada um com método de cálculo diferente. Os arquivos que o PRIMoRDiA precisa estão na pasta [data_teste/tutorials_1_2/Tutorial 1](https://github.com/igorChem/PRIMoRDiA1.0v/tree/master/data_test/tutorials_1.2/Tutorial%201). Além desses arquivos, é necessário um arquivo de texto para indicar ao PRIMoRDiA o que fazer, famoso arquivo de input. Para gerar esse arquivo automaticamente a partir do que estiver na pasta, basta rodar o programa com a flag "-input" e os parâmetros específicos para o cálculo que se queira executar. Vamos executar o comando a baixo, dentro do diretório com os arquivos mencionados.
+
+'/path/to/primordia/PRIMoRDiA_1_2_LINUX64 -input -op 1 -p mopac -lh LCP -grid 40'
+
+Depois de executar esse comando vai aparecer no diretório dois arquivos novos: primordia.input e primordia.log. Se isso não ocorrer como descrito ou houver alguma mensagem de erro verifique se o caminho para o executável está correto. Lembrando que é necessário trocar o "/path/to/primordia/" para o endereço da paste onde o executável está localizado. Abra o arquivo "primordia.input", o resultado deve ser o seguinte
+
+![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial%201/tuto1_1_2_1.png)
+
 # Análise dos Resultados
 
 ## Descritores Globais 
