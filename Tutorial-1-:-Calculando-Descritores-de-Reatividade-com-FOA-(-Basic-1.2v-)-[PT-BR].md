@@ -4,6 +4,9 @@ _Esse tutorial faz parte do conjunto básico feito para explorar as funcionalida
 
 _Tutorial em desenvolvimento. Erros, instabilidades e dúvidas, por favor, mandar para barden.igor@gmail.com_
 
+![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial%201/tuto1_1_2_00.png)
+
+
 # Introdução
 
 As teorias de reatividade sempre foram muito mais exploradas dentro da química orgânica através do estudo de orbitais moleculares de fronteira, os famigerados HOMO e LUMO. Esse estudo compreende a análise da distribuição especial desses orbitais nas moléculas e seus valores de energia. E por que esses orbitais são importantes? Primeiro, os orbitais moleculares servem para descrever a densidade de probabilidade de encontrar um elétron no espaço tridimensional; Segundo, durante as reações químicas são os elétrons que são transferidos e entre as moléculas e então os núcleos, e portanto as geometrias, são reorganizadas. Esses orbitais de fronteira, como HOMO (Highest Occupied Molecular Orbital) e LUMO (Lowest Unncupied Molecular Orbital), são os que descrevem a distribuição espacial do elétrons mais propensos a serem transferidos, ou dos níveis de energias virtuais mais propensos a receber elétrons. 
@@ -17,7 +20,11 @@ Nesse tutorial vai ser demonstrado como calcular os descritores de reatividade/q
 
 Basicamente, o que o PRIMoRDiA faz é extrair as propriedades eletrónicas de arquivos de saída (outputs) de pacotes de métodos de química quântica, e com essas informações fazer o tratamento matemático necessário para obter os descritores de reatividade. Esses descritores podem ser globais, representando uma propriedade que vale para todo o sistema molecular considerado no cálculo quântico, ou descritores locais, que por sua vez descrevem tanto uma propriedade para um dado ponto no espaço tridimensional quanto para cada átomo. Os descritores locais para os átomos são chamados de condensados, onde a parte do resultado da função local calculada para os descritores é atribuída para os átomos individualmente, tornando essa quantidade ligada as cordeadas do núcleo desse átomo.
 
-Para exemplificar o funcionamento e uso do programa, a estrutura eletrónica da molécula de acroleína foi calculada nos quatro pacotes de química quântica que são suportados pelo PRIMoRDiA, GAMESS, MOPAC, ORCA e Gaussian, cada um com método de cálculo diferente. Os arquivos que o PRIMoRDiA precisa estão na pasta [data_teste/tutorials_1_2/Tutorial 1](https://github.com/igorChem/PRIMoRDiA1.0v/tree/master/data_test/tutorials_1.2/Tutorial%201). Além desses arquivos, é necessário um arquivo de texto para indicar ao PRIMoRDiA o que fazer, famoso arquivo de input. Para gerar esse arquivo automaticamente a partir do que estiver na pasta, basta rodar o programa com a flag "-input" e os parâmetros específicos para o cálculo que se queira executar. Vamos executar o comando a baixo, dentro do diretório com os arquivos mencionados.
+Para exemplificar o funcionamento e uso do programa, a estrutura eletrónica da molécula de acroleína foi calculada nos quatro pacotes de química quântica que são suportados pelo PRIMoRDiA, GAMESS, MOPAC, ORCA e Gaussian, cada um com método de cálculo diferente. A representação gráfica do arranjo molecular da acroleína é mostrado logo abaixo.
+
+![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial%201/tuto1_1_2_01.png)
+
+Os arquivos que o PRIMoRDiA precisa estão na pasta [data_teste/tutorials_1_2/Tutorial 1](https://github.com/igorChem/PRIMoRDiA1.0v/tree/master/data_test/tutorials_1.2/Tutorial%201). Além desses arquivos, é necessário um arquivo de texto para indicar ao PRIMoRDiA o que fazer, famoso arquivo de input. Para gerar esse arquivo automaticamente a partir do que estiver na pasta, basta rodar o programa com a flag "-input" e os parâmetros específicos para o cálculo que se queira executar. Vamos executar o comando a baixo, dentro do diretório com os arquivos mencionados.
 
 '/path/to/primordia/PRIMoRDiA_1_2_LINUX64 -input -op 1 -p mopac -lh LCP -grid 40'
 
@@ -50,8 +57,27 @@ A flag "-f" indica que o pŕoximo argumento é um arquivo de input formatada par
 
 # Análise dos Resultados
 
+
 ## Descritores Globais 
+
+![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial%201/tuto1_1_2_3.png)
+![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial%201/tuto1_1_2_5.png)
 
 ## Descritores Locais Condensados 
 
+![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial%201/tuto1_1_2_5.png)
+
+![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial%201/tuto1_1_2_6.png)
+
 ## Descritores Locais Volumétricos 
+
+![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial%201/tuto1_1_2_7.png)
+
+![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial%201/tuto1_1_2_8.png)
+
+![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial%201/tuto1_1_2_9.png)
+
+![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial%201/tuto1_1_2_10.png)
+
+![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial%201/tuto1_1_2_11.png)
+
