@@ -4,7 +4,9 @@ _Esse tutorial faz parte do conjunto básico feito para explorar as funcionalida
 
 _Tutorial em desenvolvimento. Erros, instabilidades e dúvidas, por favor, mandar para barden.igor@gmail.com_
 
-![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_1/tuto1_1_2_00.png)
+
+![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_1/wiki_images/img00.png)
+
 
 # Introdução
 
@@ -21,8 +23,8 @@ Basicamente, o que o PRIMoRDiA faz é extrair as propriedades eletrónicas de ar
 
 Para exemplificar o funcionamento e uso do programa, a estrutura eletrónica da molécula de acroleína foi calculada nos quatro pacotes de química quântica que são suportados pelo PRIMoRDiA, GAMESS, MOPAC, ORCA e Gaussian, cada um com método de cálculo diferente. A representação gráfica do arranjo molecular da acroleína é mostrado logo abaixo.
 
-![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_1/tuto1_1_2_01.png)
 
+![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_1/wiki_images/img0.png)
 
 Os arquivos que o PRIMoRDiA precisa estão na pasta [data_teste/tutorials_1_2/Tutorial 1](https://github.com/igorChem/PRIMoRDiA1.0v/tree/master/data_test/tutorials_1.2/Tutorial%201). Além desses arquivos, é necessário um arquivo de texto para indicar ao PRIMoRDiA o que fazer, famoso arquivo de input. Para gerar esse arquivo automaticamente a partir do que estiver na pasta, basta rodar o programa com a flag "-input" e os parâmetros específicos para o cálculo que se queira executar. Vamos executar o comando a baixo, dentro do diretório com os arquivos mencionados.
 
@@ -30,8 +32,7 @@ Os arquivos que o PRIMoRDiA precisa estão na pasta [data_teste/tutorials_1_2/Tu
 
 Depois de executar esse comando vai aparecer no diretório dois arquivos novos: primordia.input e primordia.log. Se isso não ocorrer como descrito ou houver alguma mensagem de erro verifique se o caminho para o executável está correto. Lembrando que é necessário trocar o "/path/to/primordia/" para o endereço da paste onde o executável está localizado. Abra o arquivo "primordia.input", o resultado deve ser o seguinte
 
-![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_1/tuto1_1_2_1.png)
-
+![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_1/wiki_images/img1.png)
 
 
 O que aconteceu foi que o programa listou os arquivos que tem a extensão compativel com a do MOPAC e criou o input baseado nas outras opções dadas ao programa. Esse comando é útil para quando há vários arquivos para serem calculados na pasta. Vamos entender as opções utilizadas juntamente com a flag
@@ -46,8 +47,7 @@ O que aconteceu foi que o programa listou os arquivos que tem a extensão compat
 
 Agora, para acomodar os arquivos do outros programas vamos editar o arquivo "primordia.input" para ficar como abaixo
 
-![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_1/tuto1_1_2_2.png)
-
+![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_1/wiki_images/img2.png)
 
 Na primeira linha do input tem "#RT" seguido de "normal", que é a flag para indicar qual o Run Type ( tipo de cálculo ) e o tipo de cálculo. 
 Na segunda linha tem "#PR", flag para indicar que as próximas entradas na linha vão ser parâmetros para todos os cálculos feitos pelo PRIMoRDiA. O parâmetro "pymols" indica que queremos que o programa escreva scripts para automatizar a visualização dos resultados no Pymol, pacote gráfico para visualização e manipulação de sistemas moleculares. Todas as linhas no input que começarem com "#" não vão ser consideradas, ou seja, é possível escrever comentários começando a linha dessa forma.  Nas linhas que começarem com os inteiros, 1, 2 ou 3, serão consideradas para cálculo utilizando a opção correspondente. Na linha há argumentos posicionais/obrigatórios e argumentos não posicionais/opcionais.  
@@ -63,29 +63,27 @@ A flag "-f" indica que o pŕoximo argumento é um arquivo de input formatada par
 
 ## Descritores Globais 
 
+![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_1/wiki_images/img3.png)
 
-![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_1/tuto1_1_2_3.png)
-
-![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_1/tuto1_1_2_4.png)
+![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_1/wiki_images/img4.png)
 
 ## Descritores Locais Condensados 
 
+![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_1/wiki_images/img5.png)
 
-![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_1/tuto1_1_2_5.png)
-
-![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_1/tuto1_1_2_6.png)
-
+![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_1/wiki_images/img6.png)
 
 ## Descritores Locais Volumétricos 
 
-![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_1/tuto_1_1_2_7.png)
+![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_1/wiki_images/img7.png)
 
-![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_1/tuto_1_1_2_8.png)
+![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_1/wiki_images/img8.png)
 
-![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_1/tuto1_1_2_9.png)
+![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_1/wiki_images/img9.png)
 
-![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_1/tuto1_1_2_10.png)
+![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_1/wiki_images/img10.png)
 
-![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_1/tuto1_1_2_11.png)
+![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_1/wiki_images/img11.png)
+
 
 
