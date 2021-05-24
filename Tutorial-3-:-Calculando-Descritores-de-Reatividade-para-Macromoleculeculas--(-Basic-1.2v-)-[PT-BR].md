@@ -68,7 +68,7 @@ Vamos modificar manualmente o input com esses dados de coordenada e tamanho de c
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img4.png)
 
-Finalmente, com esse input podemos colocar o programa para roda com o seguinte cálculo 
+Finalmente, com esse input podemos colocar o programa para rodar com o seguinte cálculo 
 
 ` /path/to/PRIMoRDiA/PRIMoRDiA_1.0v_LINUX64 -f primordia.input `
 
