@@ -31,7 +31,7 @@ Os arquivos necessários para realizar o tutorial estão na pasta [data_test/tut
 
 Para gera facilitar a geração de input a partir desses arquivos vamos usar o seguinte comando
 
-' /path/to/PRIMoRDiA/PRIMoRDiA_1.0v_LINUX64 -input -op 3 -p mopac -lh LCP '
+`/path/to/PRIMoRDiA/PRIMoRDiA_1.0v_LINUX64 -input -op 3 -p mopac -lh LCP`
 
 Deve ser gerado um arquivo de nome primordia.input igual ao mostrado abaixo 
 
@@ -70,7 +70,7 @@ Vamos modificar manualmente o input com esses dados de coordenada e tamanho de c
 
 Finalmente, com esse input podemos colocar o programa para roda com o seguinte cálculo 
 
-' /path/to/PRIMoRDiA/PRIMoRDiA_1.0v_LINUX64 -f primordia.input '
+` /path/to/PRIMoRDiA/PRIMoRDiA_1.0v_LINUX64 -f primordia.input `
 
 # Análise de resultados
 
