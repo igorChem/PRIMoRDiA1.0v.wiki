@@ -96,7 +96,7 @@ E o resultado de ser como na figura seguinte, onde o Pymol vai carregar todas as
 
 ![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img7.png)
 
-Na próxima imagem nós mostramos o Pymol com somente um dos objetos ativos, o 2jof_PM7_EAS, e mostrando o comando a ser executado no terminal, que foi sleecionado/copiado a partir de um daqueles que foi executado quando o script foi chamado.
+Na próxima imagem nós mostramos o Pymol com somente um dos objetos ativos, o 2jof_PM7_EAS, e mostrando o comando a ser executado no terminal, que foi selecionado/copiado a partir de um daqueles que foi executado quando o script foi chamado.
 
 ![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img8.png)
 
@@ -119,7 +119,7 @@ A imagem resultante do comando anterior deve ser similar a figura seguinte
 
 ![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img12.png)
 
-
+Esse processo de colorir para os átomos, renderizar e salvar essas imagens 
 
 ![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img13.png)
 
