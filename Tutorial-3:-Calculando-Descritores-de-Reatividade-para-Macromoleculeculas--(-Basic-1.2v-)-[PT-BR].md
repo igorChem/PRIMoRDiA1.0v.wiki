@@ -164,18 +164,30 @@ Esses dados podem ser facilmente selecionados/copiados e transferidos para uma t
 
 ## Descritores locais Volumétricos 
 
+Os descritores com representação volumétrica segue a mesma lógica de visualização que os outros dois últimos tutoriais. A diferença, no caso dos cálculos específicos para macro moléculas, através dos métodos BD e EW, é na seleção e combinação dos orbitais moleculares. Para automatizar a visualização dos descritores básicos em representação volumétrica, o PRIMoRDiA escreve um script semelhante ao da figura abaxo, que é para a entrada 2jof_PM7_lmo.aux
 
 ![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img15.png)
 
+Para a outra entrada, 2jof_PM7.aux, também foi escrito um script desses, que deve ser executado no Pymol, como na figura abaixo
+
 ![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img16.png)
 
+Depois da execução desse script, todos os arquivos cubes devem ser carregados, objetos de volume criado e as cores e opacidade ajustados. O resultado na tela pode parecer bem confuso, mas é possível desativar os objetos e deixar ativo somente o da estrutura da proteína, e os descritores de susceptibilidade a ataque eletrofilico (EAS sigla em inglês), e de suscpetibilidade ao ataque nucleofilico (NAS sgila em inglês), como mostrado na figura abaixo. 
+
 ![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img17.png)
+
+Ainda na última figura, é mostrado alguns átomos selecionados, aqueles em que os volumes foram renderizados, que é possivel selecionar clicando na região da cadeia principal. Usando os comandos para mostrar sticks para os objetos selecionados, como já feito nesse tutorial.
+Nas próximas figuras é mostrado os comandos executados no pymol para renderizar (draw 1000, 900, antialias=2) e salvar a imamgem (png trp_dual.png)
 
 ![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img18.png)
 
 ![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img19.png)
 
+A imagem resultante está mostrada a baixo, do descritor dual, ou também chamado nos nossos trabalhos de netfilicidade, pois denota a reatividade líquida local entre nucleofilicidade e eletrofilicidade.
+
 ![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img20.png)
+
+
 
 ![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img21.png)
 
