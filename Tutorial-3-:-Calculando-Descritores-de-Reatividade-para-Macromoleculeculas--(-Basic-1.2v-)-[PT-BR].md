@@ -82,16 +82,29 @@ Para esse lançamento estável do programa, PRIMoRDiA 1.2v, a principal modifica
 
 ## Descritores locais condensados
 
-Descritores locais são funções matemáticas dependente de coordenadas espaciais, descrevendo as tendências de um certo ponto no espaço molecular. No caso dos descritores condensados, esses valores são particionados para cada centro atomico, simplificando a interpretação dos resultaos, e para o caso de grandes sistemas, tornando a visualização mais clara, já que a representação volumétrica para sistemas de proteínas e afins pode ficar bem polúida.  
+Descritores locais são funções matemáticas dependente de coordenadas espaciais, descrevendo as tendências de um certo ponto no espaço molecular. No caso dos descritores condensados, esses valores são particionados para cada centro atômico, simplificando a interpretação dos resultados, e para o caso de grandes sistemas, tornando a visualização mais clara, já que a representação volumétrica para sistemas de proteínas e afins pode ficar bem poluída. No entanto, esse tipo de representação pode ser bem complicada de trabalhar, já que é uma lista de valores por átomos, ou seja, uma tabela que pode ser significativamente grande para macromoléculas. Pensando em facilitar a análise dessas resultados, o PRIMoRDiA escreve um arquivo de PDB para cada descritor calculado com os valores no campo do b-factor, e assim podemos usar o pacote gráfico Pymol para visualizar os descritores colorindo os átomos com uma paleta customizada. Para operar o Pymol mais automaticamente possível, o PRIMoRDiA escreve um arquivo de script com o sufixo  "_pymols_pdb.pym", com um exemplo de sua estrutura mostrado abaixo. 
 
 ![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img5.png)
 
+Esse arquivo tem comandos para executar no Pymol, modificando parâmetros de visualização, e para carregar os PDBs com os descritores. Além disso ele já executa algumas paletas de cores, sendo que uma vai sobrepondo a outra, mas servem para o usuário pegar e escolher uma ou modificar seus parâmetros e cores. Abra o seu Pymol, e como na figura abaixo, execute o comando 
+
+`@2jof_PM7_pymols_pdb.pym`
+
 ![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img6.png)
+
+E o resultado de ser como na figura seguinte, onde o Pymol vai carregar todas as estruturas e pintar os átomos baseados nos descritores usando o último comando desse script.
 
 ![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img7.png)
 
+Na próxima imagem nós mostramos o Pymol com somente um dos objetos ativos, o 2jof_PM7_EAS, e mostrando o comando a ser executado no terminal, que foi sleecionado/copiado a partir de um daqueles que foi executado quando o script foi chamado.
+
 ![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img8.png)
 
+Depois de executar esse comando no Pymol o resultado é o da imagem seguinte, onde já é mostrado que os átomos de algumas cadeias laterais estão selecionados, já que somente a estrutura secundária está em evidência. com o seguinte comando no Pymol 
+
+`show sticks, sele` 
+
+Os átomos e ligações entre os mesmos serão mostrados na representação de sticks, resultando na figura abaixo, mostrando a estrutura pintada baseada nos valores de suscetibilidade a um ataque electrofílico, ou o mesmo que nucleofilicidade. Onde a cor azul está mais escuro é onde os valores são maiores, é possível alterar esses valores de máximo e mínimo bem como as cores também. 
 
 ![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img9.png)
 
