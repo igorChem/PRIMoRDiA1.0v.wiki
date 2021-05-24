@@ -73,9 +73,9 @@ The 1.0v files to complete this tutorial can be found here: https://github.com/i
 
 The tutorials links for the most recent stable release (1.2) is listed below. They are shorter than the old ones, because the resultas analyisis are well more automatized by the scripts that the software now produces. Other novelty is that we have tutorials in portuguese, which will be finished first. Also, the fourth and fifth tutorials are applications for insteresting molecular modeling simulations. 
 
-1. [Tutorial 1] 
-2. [Tutorial 2] 
-3. [Tutorial 3] 
-4. [Tutorial 4] 
-4. [Tutorial 5] 
+1. [Tutorial 1:] 
+2. [Tutorial 2:](https://github.com/igorChem/PRIMoRDiA1.0v/wiki/Tutorial-2-:-Calculando-Descritores-de-Reatividade-com-FD-(-Basic-1.2v-)-%5BPT-BR%5D)
+3. [Tutorial 3:] 
+4. [Tutorial 4:] 
+4. [Tutorial 5:] 
 
