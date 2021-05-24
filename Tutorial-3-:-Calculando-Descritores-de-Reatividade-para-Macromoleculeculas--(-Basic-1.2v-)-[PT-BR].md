@@ -72,11 +72,16 @@ Finalmente, com esse input podemos colocar o programa para rodar com o seguinte 
 
 ` /path/to/PRIMoRDiA/PRIMoRDiA_1.0v_LINUX64 -f primordia.input `
 
+O programa deve finalizar a sua execução sem erros e produzir vários arquivos no diretório, com extensão ".cube', ".pym", ".lrd" e etc. Vamos explicar os arquivos com os resultados de descritores e como analisa-los na próxima secção do tutorial.
+
 # Análise de resultados
 
+Dos resultados produzidos temos os descritores globais, locais em representação condensada ( arquivos ".lrd" ), locais em representação volumétrica ( arquivos ".cube" ) e locais condensados escritos em PDB (nas pastas "RD_PDB"). Para macromoléculas é interessante obervar os descritores globais mais por uma questão de acompanhamento da normalidade do cálculo quântico executado, pois os processos nesses sistemas tendem a ser somente locais, tendo pouca relevância a tendência de uma proteína inteira de transferir ou receber elétrons. Por isso vamos passar a análise do arquivo "primordia.global". 
 
+Para esse lançamento estável do programa, PRIMoRDiA 1.2v, a principal modificação é a consolidação dos scripts de automatização de análise e produção de resultados com qualidade de publicação, usando o pacote gráfico Pymol e o pacote estatístico R. Por isso, nos próximos passos do tutorial vai ser focado a produção de imagens a partir desses scripts. 
 
 ## Descritores locais condensados
+
 
 ![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img5.png)
 
