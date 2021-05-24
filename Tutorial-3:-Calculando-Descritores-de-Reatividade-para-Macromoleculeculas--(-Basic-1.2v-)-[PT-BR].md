@@ -119,14 +119,31 @@ A imagem resultante do comando anterior deve ser similar a figura seguinte
 
 ![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img12.png)
 
-Esse processo de colorir para os átomos, renderizar e salvar essas imagens 
+Esse processo de colorir os átomos, renderizar e salvar essas imagens pode ser repetido para todos os outros descritores. Para os descritores de dureza local é interessante utilizar outros modos de ray tracing. Para próxima imagem mostrada, foi ativado no pymol o objeto 2jof_PM7_hardness_B, e executado os seguintes comandos no pymol
+
+´set ray_trace_mode=1´
+´show sticks´ 
+´set spectrum b,white_yellow_orange_red_black,minimum=0.1,maximum=0.2´
+´ray´ 
+´png 2jof_hardneess_B.png´
 
 ![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img13.png)
+
+
+Dureza local mostra as regiões do sistema que estão mais propensas a interagir através de forças de natureza eletrostática. A aproximação utilizada foi a que é baseada na parte da interação eletron-eletron do hamiltoniano, ou seja, ligado diretamente com a contribuição energética das interações eletrostáticas que ocorrem em volta do ponto em que o descritor está sendo avaliado. 
+
+Para imagem seguinte o "ray_trace_mode" foi configurado para o valor "0", novamente, para mostrar a carga parcial nos átomos da TRP, com os seguintes comandos dentro do Pymol,
+
+´set ray_trace_mode=0´
+´show sticks´ 
+´set spectrum b,blue_white_red,minimum=-0.5,maximum=0.5´
+´ray´ 
+´png 2jof_mep.png´
 
 ![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img14.png)
 
 
-##Descritores por Residuos
+## Descritores por resíduos
 
 
 ![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img29.png)
