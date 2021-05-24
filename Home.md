@@ -69,7 +69,7 @@ The 1.0v files to complete this tutorial can be found here: https://github.com/i
 3. [Tutorial 3](https://github.com/igorChem/PRIMoRDiA1.0v/wiki/Tutorial-3-(1.0v):-Calculating-Reactivity-Descriptors-for-Macromolecules): Band Reactivity Descriptors
 4. [Tutorial 4](https://github.com/igorChem/PRIMoRDiA1.0v/wiki/Tutorial-4-(1.0v):-Electron-Density-and-Molecular-Orbitals-Generation): Electron Density and Molecular Orbital generation
 
-# Tutorials for 1.2v (underdevelopment)
+# Tutorials for 1.2v (In development)
 
 The tutorials links for the most recent stable release (1.2) is listed below. They are shorter than the old ones, because the resultas analyisis are well more automatized by the scripts that the software now produces. Other novelty is that we have tutorials in portuguese, which will be finished first. Also, the fourth and fifth tutorials are applications for insteresting molecular modeling simulations. 
 
