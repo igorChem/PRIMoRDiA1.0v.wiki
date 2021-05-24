@@ -121,11 +121,15 @@ A imagem resultante do comando anterior deve ser similar a figura seguinte
 
 Esse processo de colorir os átomos, renderizar e salvar essas imagens pode ser repetido para todos os outros descritores. Para os descritores de dureza local é interessante utilizar outros modos de ray tracing. Para próxima imagem mostrada, foi ativado no pymol o objeto 2jof_PM7_hardness_B, e executado os seguintes comandos no pymol
 
-´set ray_trace_mode=1´
-´show sticks´ 
-´set spectrum b,white_yellow_orange_red_black,minimum=0.1,maximum=0.2´
-´ray´ 
-´png 2jof_hardneess_B.png´
+`set ray_trace_mode=1`
+
+`show sticks`
+
+`set spectrum b,white_yellow_orange_red_black,minimum=0.1,maximum=0.2`
+
+`ray`
+
+`png 2jof_hardneess_B.png`
 
 ![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img13.png)
 
@@ -135,10 +139,15 @@ Dureza local mostra as regiões do sistema que estão mais propensas a interagir
 Para imagem seguinte o "ray_trace_mode" foi configurado para o valor "0", novamente, para mostrar a carga parcial nos átomos da TRP, com os seguintes comandos dentro do Pymol,
 
 `set ray_trace_mode=0`
+
 `show sticks`
+
 `set spectrum b,blue_white_red,minimum=-0.5,maximum=0.5`
+
 `ray`
+
 `png 2jof_mep.png`
+
 
 ![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img14.png)
 
