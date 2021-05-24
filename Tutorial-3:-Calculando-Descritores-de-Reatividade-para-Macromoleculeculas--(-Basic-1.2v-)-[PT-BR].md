@@ -104,15 +104,22 @@ Depois de executar esse comando no Pymol o resultado é o da imagem seguinte, on
 
 `show sticks, sele` 
 
-Os átomos e ligações entre os mesmos serão mostrados na representação de sticks, resultando na figura abaixo, mostrando a estrutura pintada baseada nos valores de suscetibilidade a um ataque electrofílico, ou o mesmo que nucleofilicidade. Onde a cor azul está mais escuro é onde os valores são maiores, é possível alterar esses valores de máximo e mínimo bem como as cores também. 
 
 ![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img9.png)
 
+Os átomos e ligações entre os mesmos serão mostrados na representação de sticks, resultando na figura seguinte, mostrando a estrutura pintada baseada nos valores de suscetibilidade a um ataque electrofílico, ou o mesmo que nucleofilicidade. Onde a cor azul está mais escuro é onde os valores são maiores, é possível alterar esses valores de máximo e mínimo bem como as cores também. Na figura abaixo é possível observar na área de execução de comandos do Pymol o comando "ray". Escreva o mesmo e execute.
+
 ![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img10.png)
+
+O resultado do comando "ray" aparece logo abaixo, com a estrutura renderizada e como mostra na figura, na área de execução de comandos tem "png trp_nucleophilicity.png" que escreve um arquivo de imagem do tipo png.
 
 ![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img11.png)
 
+A imagem resultante do comando anterior deve ser similar a figura seguinte
+
 ![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img12.png)
+
+
 
 ![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img13.png)
 
