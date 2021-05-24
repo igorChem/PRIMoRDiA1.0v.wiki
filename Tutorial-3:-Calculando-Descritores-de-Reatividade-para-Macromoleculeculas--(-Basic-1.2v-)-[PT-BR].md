@@ -154,8 +154,11 @@ Para imagem seguinte o "ray_trace_mode" foi configurado para o valor "0", novame
 
 ## Descritores por resíduos
 
+Para macromoléculas biológicas há diversas análises focadas em propriedades e estáticas em função dos monomeros que os compoem. Na grande maioria, esses sistemas são proteínas que são compostas de fragmentos de amino-ácidos, chamados de resíduos de amino-ácidos. Da mesma forma que já apresentamos os descritores condensados para os átomos, é interessante analisar esses valores para cada um desses fragmentos do sistema. PRIMoRDiA utiliza as informações do PDB para somar os descritores dos átomos por residuo e escrever em um arquivo formatado, como na figura abaixo
 
 ![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img29.png)
+
+Esses dados podem ser facilmente selecionados/copiados e transferidos para uma tabela de excel/libreoffice, como é exemplificado na figura seguinte. Para uma dada trajetória, de dinâmica molecular ou coordenada de reação, valores para residuos especificos podem ser reunidos e analisados durante esses processos. Mais sobre isso é exemplificado no Tutorial 5.  
 
 ![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img30.png)
 
