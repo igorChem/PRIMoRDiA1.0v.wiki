@@ -14,21 +14,63 @@ Abaixo uma imagem ilustrativa da dureza química ( método baseado no potencial 
 Esse tutorial faz parte do conjunto básico feito para explorar as funcionalidades do lançamento estável 1.2v
 Tutorial em desenvolvimento. Erros, instabilidades e dúvidas, por favor, mandar para barden.igor@gmail.com
 
+Confira nossos trabalhos para saber mais sobre como esses descritores foram desenvolvidos e como podem ser aplicados em sistemas reais:
+
+1. Grillo, I. B., Urquiza‐Carvalho, G. A., Chaves, E. J. F., & Rocha, G. B. (2020). Semiempirical methods do Fukui functions: Unlocking a modeling framework for biosystems. Journal of Computational Chemistry, 41(9), 862-873.
+
+2. Grillo, I. B., Urquiza-Carvalho, G. A., Bachega, J. F. R., & Rocha, G. B. (2020). Elucidating Enzymatic Catalysis Using Fast Quantum Chemical Descriptors. Journal of Chemical Information and Modeling, 60(2), 578-591.
 # Introdução
 
-O PRIMoRDiA é um programa que foi desenvolvido desde o início para o cálculo de descritores de reatividade para grandes moléculas com relevância para sistemas biológicos, mais especificamente proteínas e fragmentos de DNA/RNA. Essas moléculas são biopolímeros e possuem tem uma estrutura eletrónica peculiar, com vários orbitais moleculares com energias simiulares as do HOMO e LUMO e com distribuição espacial relevante para processos químicos que envolvam esses sistemas. 
-
-O PRIMoRDiA tem implementado dois métodos para combinar esse orbitais moleculares. O
+O PRIMoRDiA é um programa que foi desenvolvido desde o início para o cálculo de descritores de reatividade para grandes moléculas com relevância para sistemas biológicos, mais especificamente proteínas e fragmentos de DNA/RNA. Essas moléculas são biopolímeros e possuem tem uma estrutura eletrónica peculiar, com vários orbitais moleculares com energias similares as do HOMO e LUMO e com distribuição espacial relevante para processos químicos que envolvam esses sistemas. 
 
 # Arquivos, input e execução
 
+Os arquivos necessários para realizar o tutorial estão na pasta [data_test/tutorial_1_2/Tutorial_3](https://github.com/igorChem/PRIMoRDiA1.0v/tree/master/data_test/tutorials_1.2/Tutorial_3) deste repositório. Os arquivos correspondem a outputs programa mopac de cálculos feitos com método semi-empírico PM7, um com método de escalonamento linear mozyme [2jof_PM7_lmo.aux](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/2jof_PM7_lmo.aux), e sem esse método [2jof_PM7.aux](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/2jof_PM7.aux). Para cada um desses arquivos tem um arquivo de PDB, que são exatamente iguais em conteúdo e contém as informações relevantes ao biopolímero que vai ser utilizado pelo PRIMoRDiA para escrever descritores e representações especiais. Esses PDBs são baseados no que pode ser encontrado pelo código [2JOF](https://www.rcsb.org/structure/2JOF). A representação em cartoon desse polipeptideo se encontra abaixo
+
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img1.png)
+
+Para gera facilitar a geração de input a partir desses arquivos vamos usar o seguinte comando
+
+'/path/to/PRIMoRDiA/PRIMoRDiA_1.0v_LINUX64 -input -op 3 -p mopac -lh LCP '
+
+Deve ser gerado um arquivo de nome primordia.input igual ao mostrado abaixo 
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img2.png)
 
+A primeira keyword encontrada no arquivo é "#RT normal" para indicar que o Run Type ( tipo de cálculo ) é do tipo comum esperado para a execução do PRIMoRDiA. O keyword "#PR" indica os que as próximas entradas na linha são parâmetros especiais, que no caso, por hora, é "eband" e "1", indicando que o limite para considerar orbitais moleculares em relação HOMO-LUMO é de 1eV. As duas linhas que começam com o inteiro "3", indicam a opção de cálculo do PRIMoRDiA especial para macromoléculas, e que contém argumentos posicionais obrigatórios explicado a baixo para a primeira linha
+
+1. "3"           : Indica a opção de cálculo dos descritores para o PRIMoRDiA
+2. "2jof_PM7.aux": Nome do arquivo de output que contém a informação de estrutura eletrônica
+3. "LCP"         : Keyword para opção de dureza local para ser calculada na versão volumétrica 
+4. "0"           : Granularidade dos arquivos de cube a serem gerados para os descritores volumétricos, zero indica que esses cálculos de grid não serão gerados.
+5. "0"           : Número máximo de orbitais moleculares a ser utilizados pelo método BD
+6. "2jof_PM7.pdb": Nome do PDB com as informações de referência
+7. "0"           : Coordenada do eixo x para o centro da caixa a ser gerado para os descritores voluemétricos
+8. "0"           : Coordenada do eixo y para o centro da caixa a ser gerado para os descritores voluemétricos
+9. "0"           : Coordenada do eixo z para o centro da caixa a ser gerado para os descritores voluemétricos
+10. "0"          : Tamanho do lado da caixa a ser gerada a partir do centro dado pelas coordenadas acima 
+11. "EW"         : Keyword para sinalizar o método de cálculo de descritores para macromoléculas ponderado por energia
+
+Para a produção de arquivos de cube, com dados volumétricos, é possivel limitar uma área de cálculo, para obter uma definição maior com menor custo computacional. Para isso é necessário definir um caixa onde o grid vai ser calculado, onde o centro e o tamanho é dado no arquivo de input, como foi indicado acima. 
+
+O PRIMoRDiA tem implementado dois métodos para combinar esse orbitais moleculares:
+
+1. Band Density ( BD: sigla e Keyword utilizada dentro do programa )
+2. Energy weighted ( EW: sigla e Keyword utilizada dentro do programa )
+
+O primeiro é inspirado no cálculo de densidade eletrónica, só que considerando uma parte limitada dos orbitais moleculares a partir do HOMO, para os ocupados, e LUMO para os virtuais. O segundo é uma combinação que é ponderada pela diferença de energia dos orbitais moleculares dos orbitais de fronteira HOMO-LUMO. Há um limite para considerar esses orbitais que é definido por um valor de corte de energia definido pelo usuário. 
+
+Vamos editar o arquivo de input para que a primeira entrada rode com o método BD e a segunda rode com uma caixa definida para os descritores volumétricos. Nesse exemplo vamos definir o centro da caixa nas cordenadas do nitorgênio da cadeia lateral do resíduo TRP_6, como mostrado a baixo no arquivo PDB 
+
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img3.png)
 
+Vamos modificar manualmente o input com esses dados de coordenada e tamanho de caixa 10 angstroms, com o input ficando assim
+
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img4.png)
+
+Finalmente, com esse input podemos colocar o programa para roda com o seguinte cálculo 
+
+'/path/to/PRIMoRDiA/PRIMoRDiA_1.0v_LINUX64 -f primordia.input '
 
 # Análise de resultados
 
