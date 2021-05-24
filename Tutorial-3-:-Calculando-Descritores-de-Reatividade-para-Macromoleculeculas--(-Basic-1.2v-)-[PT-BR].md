@@ -82,6 +82,7 @@ Para esse lançamento estável do programa, PRIMoRDiA 1.2v, a principal modifica
 
 ## Descritores locais condensados
 
+Descritores locais são funções matemáticas dependente de coordenadas espaciais, descrevendo as tendências de um certo ponto no espaço molecular. No caso dos descritores condensados, esses valores são particionados para cada centro atomico, simplificando a interpretação dos resultaos, e para o caso de grandes sistemas, tornando a visualização mais clara, já que a representação volumétrica para sistemas de proteínas e afins pode ficar bem polúida.  
 
 ![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img5.png)
 
