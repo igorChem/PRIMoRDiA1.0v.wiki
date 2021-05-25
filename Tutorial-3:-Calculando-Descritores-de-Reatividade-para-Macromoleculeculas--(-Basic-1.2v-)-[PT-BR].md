@@ -187,15 +187,28 @@ A imagem resultante está mostrada a baixo, do descritor dual, ou também chamad
 
 ![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img20.png)
 
-
+Para analisar a dureza local, calculada com o método LCP, baseado no potencial químico local, os outros objetos de volume devem ser desativados e o 2jof_PM7FOA_hardness, como na figura abaixo. Para ajustar as superfícies de renderização e suas opacidades, tem que clicar no 'volume' nos botões disponíveis na janela do Pymol que fica a direita da linha de comando. Vai aparecer uma janela com os pontos coloridos posicionados em um painel de duas coordenadas, a do valor e da opacidade. Com o mouse é possível mudar os valores e aprimorar a visualização do descritor. 
 
 ![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img21.png)
 
+Na figura abaixo é mostrado um exemplo de modificação, adicionando uma terceira superfície de cor magenta, com valores e opacidades modificadas. Esses valores podem ser configurados pela linha de comando, como é feito pelo script escrito pelo PRIMoRDiA. 
+
 ![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img22.png)
+
+Usando novamente o comando "draw" e "png", como nos exemplos anteriores, a imagem abaixo pode ser renderizada e salva. 
 
 ![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img23.png)
 
+A produção desses descritores tem um custo computacional que escala na terceira potencia com o tamanho do grid. E para sistemas moleculares bem maiores que moléculas orgânicas comuns, com até 30 a 50 átomos, o tamanho da caixa padrão faz com as voxels fique bem espaçadas, perdendo a resolução. A solução seria usar um tamanho de grid maior, que torna o cálculo computacionalmente bem custoso. 
+Uma função que pode ser de grande utilidade para sistemas grandes, principalmente sistemas enzimáticos, é calcular esses descritores para uma caixa cubica de tamanho limitado para comprender uma região de interesse. Isso foi feito para a segunda entrada do input desse tutorial, 2jof_PM7_lmo.aux, com uma caixa de lado de 10 angstrons centrada no nitrogênio da cadeia lateral do residuo TRP-6. Os resultados podem ser visualizados no Pymol como no caso anterior, abrido o Pymol e executando na área de linha de comando do Pymol o seguinte comando
+
+`@2jof_PM7_lmo_pymols.pym`
+
+O resultado no Pymol pode ser conferido na figura abaixo
+
 ![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img24.png)
+
+
 
 ![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img25.png)
 
