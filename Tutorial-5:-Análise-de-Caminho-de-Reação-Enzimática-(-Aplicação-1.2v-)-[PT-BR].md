@@ -65,10 +65,13 @@ Vamos analisar os outros parâmetros do input
  * 0      : parâmetro não relevante com grid 0
  * EW     : Keyword para o método de combinação de orbitais moleculares
 
+Com o input explicado, é só executar ele com o seguinte comando
 
-
+`/path/to/primordia/PRIMoRDiA_1.2v_LINUX64 -f primordia.input` 
 
 # Análise de resultados
+
+
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_5/wiki_images/img2.png)
 
