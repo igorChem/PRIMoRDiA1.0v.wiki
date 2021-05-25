@@ -68,6 +68,10 @@ Os descritores locais condensados são valores dos descritores que são associad
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_4/wiki_images/img6.png)
 
+Na próxima figura é possível ver a tabela com alguns valores de descritores separados para alguns dos átomos de interesse em relaão ao valor de pKa. Em verde mostra os maiores valores e em rosa os menores. Cmpare com os dados mostrados na primeira tabela desse tutorial
+
+![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_4/wiki_images/img16.png)
+
 Os descritores volumetricos são escritos em um tipo de arquivo bem conhecido, gaussian cube, que são arquivos formatados para conter dados de vizualização de campos escalares em um grid, sendo que cada ponto de valor é associado a uma voxel (versão 3D de um pixel). O interessante desses arquivos é que a maioria dos pacotes gŕaficos para visualização molécular conseguem ler eles e produzir algum tipo de representação dessa informação visual. Abaixo vemos um exemplo de um arquivo desses para um descritor calculado para o PRIMoRDiA
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_4/wiki_images/img7.png)
@@ -92,19 +96,27 @@ E vai ser salva no seu diretório uma imagem como a mostrada abaixo
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_4/wiki_images/img11.png)
 
-
+Nessa imagem é possível observar as superfícies renderizadas na cor azul estão localizadas em átomos de oxigénio, e representa a tendência desses locais de receber um ataque eletrolítico, e portanto são nucleófilos, e em rosa e vermelho locais onde tendem a receber um ataque nucleofílico e portanto são eletrófilos. Para o ácido aspártico, quase todos os oxigênios de ácido carboxilico apresentam ser nucleófilos, mas com clara preferência para um dos oxigênios da cadeia lateral. Enquanto isso, no grupo amina apresenta ser um eletrófilo, com uma disposição esférica do descritor ao redor do grupo, sinalizando que qualquer proton pode ser retirado para que o par de eletrons desse nitrogênio carregado positivamente seja restaurado.
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_4/wiki_images/img12.png)
 
+Passando para a análise do descritor de duzera, nós destivamos os objetos de volume anteriores no Pymol e ativamos o último, "aspFOA_Hardness_vol", uma represetação volumétrica do descritor deve aparecer como mostrado na figura abaixo
+
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_4/wiki_images/img13.png)
 
+A janela que aparece ao lado da última figura é aberta clcando em "volume" no painel ao lado da área de execução de comandos do Pymol. clicando e movimentando os pontos nessa janela é possivel mudar as cores, os valores das iso-superfícies e suas opacidades. Também é possivel adicionar mais iso-superfícies. Na figura abaixo é mostrado uma modificação feita para o descritores de dureza local
+
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_4/wiki_images/img14.png)
+
+Repetindo o processo de renderização e de salvar as imagens para os outros sistemas, nós obtemos os descritores para quatro sistemas, como mostrada nas próximas duas figuras. 
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_4/wiki_images/img15.png)
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_4/wiki_images/img16.png)
 
+# Considerações Finais
 
+Juntando as informações que podemos observar dos descritores condensados e volumétricos, podemos ver que essas quantidades teóricas consegume localizar os as porções das moléculas onde transferências de protons podem ocorrer. O descritore de dureza química é o mais apropriado para esse tipo de processo, transferência de pequenos grupos carregados, e mostou uma relação com o pKa dos grupos amina, com a cisteina mostrando a maior dureza no nitrogênio e também o maior pKa. Obviamente, esse pequeno estudo está repleto de limitações e só tem intenção de mostrar uma relação prática dos resultados obtidos com o PRIMoRDiA e um problema de modelagem molecular comum. 
 
 
 
