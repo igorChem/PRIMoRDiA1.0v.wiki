@@ -34,8 +34,7 @@ Depois de executar esse comando vai aparecer no diretório dois arquivos novos: 
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_1/wiki_images/img1.png)
 
-
-O que aconteceu foi que o programa listou os arquivos que tem a extensão compativel com a do MOPAC e criou o input baseado nas outras opções dadas ao programa. Esse comando é útil para quando há vários arquivos para serem calculados na pasta. Vamos entender as opções utilizadas juntamente com a flag
+Depois do último comando, o programa listou os arquivos que tem a extensão compatível com a do MOPAC e criou o input baseado nas outras opções dadas ao programa. Esse comando é útil para quando há vários arquivos para serem calculados na pasta. Vamos entender as opções utilizadas juntamente com a flag
 
 * -op: é a flag para indicar a opção de cálculo que vai ser passada no próximo argumento
 * 1: é a opção de cálculo passada, ela indica que os descritores vão ser obtidos com FOA
