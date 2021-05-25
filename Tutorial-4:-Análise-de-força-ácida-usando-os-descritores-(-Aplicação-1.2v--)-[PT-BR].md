@@ -1,24 +1,61 @@
+Esse tutorial segue a mesma lógica do Tutorial 1, mas focado na interpretação dos resultados. Como nesse primeiro, esse tutorial vamos demonstrar como utilizar o programa para obter os descritores de reatividade usando as informações dos orbitais moleculares de fronteira, opção 1 de cálculo do PRIMoRDiA. Vamos usar dados de calculo quânticos, usando métodos semiempiricos calculados no MOPAC, para quatro aminoácidos, para gerar descritores de reatividade que podem ser utilizados para explicar os locais preferenciais de protonação.  
+
+Esse tutorial faz parte do conjunto básico feito para explorar as funcionalidades do lançamento estável 1.2v
+
+Tutorial em desenvolvimento. Erros, instabilidades e dúvidas, por favor, mandar para barden.igor@gmail.com
+
+_Imagem abaixo ilustrativa_ 
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_4/wiki_images/cover.png)
 
 # Introdução
 
+Aminoácidos são moléculas orgânicas anfoteras, isto é, podem agir como ácidos e bases, devido ao grupo amina e carboxil. Além disso, alguns tem cadeias laterais que são considerados como ácidos ou bases, e quando estão na composição de uma proteína essa acidez/basicidade vai ser relevante para diversos processos e propriedades. 
 
-# Arquivos, input e execução 
+A força ácida é medida pelo pKa, que é o negativo do log da constante de força ácida. De forma resumida, quando o pH está menor que o pKa de um grupo da molécula esse grupo tende a ficar protonado e se o pH for maior esse grupo fica sem o proton. Ou seja, quanto menor o pKa mais ácido e quanto maior mais básico. No entanto, as medidas de pKa mudam com o ambiente químico e a sua obtenção de forma teórica apresenta diversos desafios quando os sistemas envolvidos são proteínas.  
 
+Os descritores podem ser úteis para identificar locais nas moléculas para sítios preferências para transferência de elétrons. Mais espeficificamente, a dureza local é o descritor ideal para transferência de prótons, que é um partícula pequena carregada e portanto dominado por interações de natureza eletrostática. Nesse tutorial, vamos calcular os descritores para uma cysteína, ácido aspártico, ácido glutâmico e uma lisina, e cruzar com dados de pKa e potencial de ionização, que são mostrados na tabela abaixo. 
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_4/wiki_images/img17.png)
 
+# Arquivos, input e execução 
+
+Os quatro aminoácidos foram calculados com o MOPAC usando método semiempirico AM1, e os arquivos com a estrutura eletrônica estão na pasta do tutorial [data_test/tutorial_1_2/Tutorial_4](https://github.com/igorChem/PRIMoRDiA1.0v/tree/master/data_test/tutorials_1.2/Tutorial_4). 
+
+Para fazer o input para o PRIMoRDIA é só rodar o seguinte código
+
+`/path/to/primordia/PRIMoRDiA_1_2v_LINUX64 -input -op 1 -p mopac -lh LCP -grid 40 `
+
+Esse código deve gerar um arquivo como o mostrado a baixo
+
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_4/wiki_images/img1.png)
+
+O que aconteceu foi que o programa listou os arquivos que tem a extensão compatível com a do MOPAC e criou o input baseado nas outras opções dadas ao programa. Esse comando é útil para quando há vários arquivos para serem calculados na pasta. Vamos entender as opções utilizadas juntamente com a flag
+
+* -op: é a flag para indicar a opção de cálculo que vai ser passada no próximo argumento
+* 1: é a opção de cálculo passada, ela indica que os descritores vão ser obtidos com FOA
+* -p: é flag que para indicar o programa de origem dos arquivos de saída
+* mopac: é a keyword que indica que o programa dos arquivos de saída na pasta vieram do pacote de química quântica MOPAC 
+* -lh: é a flag para indicar qual método de dureza local vai ser adotado para descritores volumétricos. Para os condensados, todos os métodos de dureza local disponíveis são calculados. 
+* LCP: método de dureza local requerido para a representação volumétrica. É a sigla de Local Chemical Potential. 
+* -grid: flag que serve para indicar o finura do grid para os resultados dos descritores em representação volumétrica. Quanto maior o valor, maior a resolução, mas também maior o custo computacional que escala na terceira potência. 
+
+A primeira keyword encontrada no arquivo é "#RT normal" para indicar que o Run Type ( tipo de cálculo ) é do tipo comum esperado para a execução do PRIMoRDiA. O keyword "#PR" indica os que as próximas entradas na linha são parâmetros especiais, que no caso, por hora, é "eband" e "1", indicando que o limite para considerar orbitais moleculares em relação HOMO-LUMO é de 1eV. Mas por hora vamos tirar essa keyword que não é relevante para o cálculo de moléculas normais e vamos adicionar a keyword "pymols" para produzir scripts para automatizar a visualização dos descritores locais.  O input que vamos rodar é o que é mostrado abaixo
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_4/wiki_images/img2.png)
 
-![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_4/wiki_images/img3.png)
+e o comando para executar o PRIMoRDiA com esse input é o se
 
+`/path/to/primordia/PRIMoRDiA_1_2v_LINUX64 -f primordia.input `
+
+Depois de rodar esse comando o programa de indicar o tempo total de execução. No mesmo diretório onde os dados e o input se encontram, vários novos arquivos de vários tipos devem aparecer. Vamos explicar eles a analisar na próxima parte do tutorial.
 
 # Análise de resultados 
 
+Os descritores globais saem em arquivos com final ".GRD", mas é mais útil para visualização abrir o arquivo "primordia.global", como na figura abaixo que mostra o arquivo
+
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_4/wiki_images/img3.png)
+
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_4/wiki_images/img4.png)
 
