@@ -56,22 +56,43 @@ Os descritores globais saem em arquivos com final ".GRD", mas é mais útil para
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_4/wiki_images/img3.png)
 
+Os valores podem ser facilmente copiados e colados em uma tabela de excel/libreoffice, como mostrado na figura seguinte. Os descritores globais são propriedades para todo o sistema molecular calculado e normalmente é utilizado para comparar entre diferentes sistemas isolados. Na sua maioria, essas propriedades dizem respeito a facilidade com que o sistema tem em doar elétrons e seu impacto energético nesse processo de transferência de carga. O PRIMoRDiA aproveita que faz uma leitura da saída dos programs de mecânica quãntica e já separa também dados como energia eletrónica total e calor de formação (HOF).
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_4/wiki_images/img4.png)
 
+Os descritores locais condensados são valores dos descritores que são associados com os centros atomicos dos sistemas moleculares, e são utilizados para propor sitios de maior propensão de ocorrer determinado processo. São mais utilizados para comparação de reatividade intramolecular, mas há alguns que através de combinação com descritores globais também são utilizados para compara regiões das moléculas entre diferentes sistemas. Abaixo nós podemos ver a tabela de valores produzida para a entrada "asp.aux" do input utilizado. 
+
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_4/wiki_images/img5.png)
+
+ Mais uma vez, esses valores podem ser selecinados/copiados e transferidos para uma tabela comum, como mostrado na figura seguinte
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_4/wiki_images/img6.png)
 
+Os descritores volumetricos são escritos em um tipo de arquivo bem conhecido, gaussian cube, que são arquivos formatados para conter dados de vizualização de campos escalares em um grid, sendo que cada ponto de valor é associado a uma voxel (versão 3D de um pixel). O interessante desses arquivos é que a maioria dos pacotes gŕaficos para visualização molécular conseguem ler eles e produzir algum tipo de representação dessa informação visual. Abaixo vemos um exemplo de um arquivo desses para um descritor calculado para o PRIMoRDiA
+
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_4/wiki_images/img7.png)
+
+Para gerar no Pymol a visualização desses descritores é só abrir o programa e executar o script que o PRIMoRDiA produziu para cada entrada, com o final "pymols.pym", como é feito na figura abaixo o ácido aspártico
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_4/wiki_images/img8.png)
 
+Depois da execução desse comando, todos os principais descritores vão ser carregados na tela, como mostrado na próxima figura
+
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_4/wiki_images/img9.png)
+
+Agora, no Pymol ainda, vamos selecionar somente os objetos de volume e a estrutura, rotacionar o sistema para obter uma boa visualização. Para salvar a imagem em alta resolução execute no Pymol o comando "draw  3000,2800,antialias=2", como mostrado na figura a baixo
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_4/wiki_images/img10.png)
 
+Em seguida é só salvar a imagem com um comando como esse
+
+`png asp_dual.png`
+
+E vai ser salva no seu diretório uma imagem como a mostrada abaixo
+
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_4/wiki_images/img11.png)
+
+
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_4/wiki_images/img12.png)
 
