@@ -69,9 +69,11 @@ Com o input explicado, é só executar ele com o seguinte comando
 
 `/path/to/primordia/PRIMoRDiA_1.2v_LINUX64 -f primordia.input` 
 
+O programa deve terminar os cálculos sem problemas. Vamos seguir para próxima etapa e visualizar os resultados.
+
 # Análise de resultados
 
-
+Para analisar todos os descritores e outras propriedades de energia, o PRIMoRDiA cria um script para executar no R para gerar automaticamente gráficos dessas quantidades variando em função das etapas. Depois da execução deve aparecer arquivos com sufixo ".R", um deles com o 
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_5/wiki_images/img2.png)
 
