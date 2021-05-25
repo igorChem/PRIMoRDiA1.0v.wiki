@@ -39,7 +39,7 @@ Vamos analisar os outros parâmetros do input
  * #Reaction: flag para sinalizar que vai ser passado parâmetros para análise de coordenada de reação
  * RC1:       keyword sinalizando que vais ser passado o número dos átomos que compõem a coordenada de reação
  * 98:        número do átomo de carbono (C1) do GAP 
- * 107:       número do átomo de hidrogênio (H1) ligado ao GAP
+ * 107:       número do átomo de hidrogênio (H1) ligado ao DHAP
  * 51:        número do átomo de oxigênio (OE2) do GLU
 
 3. Quarta linha
@@ -73,9 +73,17 @@ O programa deve terminar os cálculos sem problemas. Vamos seguir para próxima 
 
 # Análise de resultados
 
-Para analisar todos os descritores e outras propriedades de energia, o PRIMoRDiA cria um script para executar no R para gerar automaticamente gráficos dessas quantidades variando em função das etapas. Depois da execução deve aparecer arquivos com sufixo ".R", um deles com o 
+Para analisar todos os descritores e outras propriedades de energia, o PRIMoRDiA cria um script para executar no R para gerar automaticamente gráficos dessas quantidades variando em função das etapas. Depois da execução deve aparecer arquivos com sufixo ".R", um deles com nome "sys0_reaction_analysis.R" e outro "sys0_residuos_analysis.R". Vamos executar o primeiro com o Rscript, como no comando abaixo
+
+`Rscript  sys0_reaction_analysis.R` 
+
+Depois desse comando, o R deve produzir diversos arquivos de imagem com propriedades globais e locais para cada átomo da coordenada de reação. Na figura abaixo é mostrado um desses arquivos com as propriedades globais
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_5/wiki_images/img2.png)
+
+
+
+![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_5/wiki_images/img6.png)
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_5/wiki_images/img3.png)
 
@@ -83,7 +91,7 @@ Para analisar todos os descritores e outras propriedades de energia, o PRIMoRDiA
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_5/wiki_images/img5.png)
 
-![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_5/wiki_images/img6.png)
+
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_5/wiki_images/img7.png)
 
