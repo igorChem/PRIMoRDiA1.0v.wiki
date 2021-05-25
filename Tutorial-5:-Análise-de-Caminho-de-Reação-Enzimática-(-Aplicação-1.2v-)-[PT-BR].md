@@ -14,13 +14,59 @@ O estudo do mecanismo dessas reações é muito importante para o desenvolviment
 
 Nós utilizamos esse enzima para testar a eficácia dos descritores de caracterizar teoricamente essa reação, descrevendo as principais forças, interações e efeitos do ambiente. A TIM é uma das enzimas mais caracterizadas na literatura, é uma enzima central no caminho glicolitico da interconversão do 3-fosfato D-gliceroldeído (GAP em inglês) para o fosfato dihidroxiacetona, com grande eficiência.
 
-Nesse tutorial nós vamos calcular os descritores para esse sistema em uma trajetória de reação obtida por simulação de QM/MM
+Nesse tutorial nós vamos calcular os descritores para esse sistema em uma trajetória de reação obtida por simulação de QM/MM.
 
 # Arquivos, input e execução
 
+Os arquivos necessários para os cálculos desse tutorial estão na pasta [data_test/tutorial_1_2/Tutorial_5](https://github.com/igorChem/PRIMoRDiA1.0v/tree/master/data_test/tutorials_1.2/Tutorial_5). São arquivos de ".aux" e ".pdb", para as etapas do caminho de reação. Esse caminho de reação engloba somente 110 átomos, feito dessa forma para obter arquivos mais leves para o tutorial. A trajetória do scan foi obtida como explicado no tutorial do [easyhybrid](https://sites.google.com/site/gtkdynamo/tutorials/6---enzyme-reaction).
 
+Para fazer as análises especiais para a reação enzimática nós vamos outro método de execução, que é sinalizado no PRIMoRDiA pela keyword "reaction" depois de "#RT" na primeira linha, ou seja, o Run Type passa para o modo de reação. Na pasta já tem o arquivo de input, que agora possui vários elementos importantes de citar, e está mostrado na figura abaixo
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_5/wiki_images/img1.png)
+
+É possível perceber que tem varias outras linhas com keywords antes não usadas e somente uma entrada de arquivo ".aux"
+para rodar com a opção 3 de cálculo. Como esse é um cálculo para reação química, o PRIMoRDiA entende aquela entrada como valendo para todos os auxs na pasta que tenham o sufixo sinalizado, nesse caso no nosso input foi o sufixo "sys", rodando de "sys0.aux" até "sys14.aux", obedecendo o parâmetro "dimX". 
+
+Vamos analisar os outros parâmetros do input
+
+1. Segunda linha 
+ * #PR:     flag para sinalizar que serão dados parâmetros para o PRIMoRDiA 
+ * eband:   keyword sinalizando que o próxima parâmetro é um inteiro com o valor de energia de corte para considerar os orbitais moléculares
+ * Rscript: Keyword importante par gerar os scripts de análise dos descritores durante a trajetória de reação
+ * pymols:  keyword para o output de scripts para o pymol
+
+2. Terceira linha 
+ * #Reaction: flag para sinalizar que vai ser passado parâmetros para análise de coordenada de reação
+ * RC1:       keyword sinalizando que vais ser passado o número dos átomos que compõem a coordenada de reação
+ * 98:        número do átomo de carbono (C1) do GAP 
+ * 107:       número do átomo de hidrogênio (H1) ligado ao GAP
+ * 51:        número do átomo de oxigênio (OE2) do GLU
+
+3. Quarta linha
+ * #Reaction: flag para sinalizar que vai ser passado parâmetros para análise de coordenada de reação
+ * dimX     : keyword para sinalizar que o pŕoximo valor na linha da o número de etapas da trajetória
+ * 15       : número de etapas da trajetória
+
+4. Quinta linha
+ * #TRJ     : flag sinalizando que nessa linha serão passadas parâmetros para análise de trajetórias
+ * residues : keyword que sinaliza que os próximos valores passados na linha serão números dos residuos do PBD para monitorar as propriedades
+
+5. Sexta linha
+ * 3      : opção de cálculo do PRIMoRDiA para macromoléculas
+ * sys.aux: nome base para os arquivos, antes do ponto o prefixo sem o número que indica o frame, e depois do ponto a extensão do arquivo
+ * none   : keyword sinalizando que nenhum métodos de dureza local foi pedido para cálculo da representação volumétrica, o que já não seria feito já que o valor de grid é zero
+ * 0      : finura do grid para representação volumétrica, sempre deixar em zero até uma nova atualização do software
+ * 10     : número máximo de orbitais moleculares de fronteira para ser utilizado se o método de combinação de orbitais for BD
+ * sys.pdb: nome base para os arquivos de pdb, mesma lógica para os arquivos que contém a estrutura eletrónica
+ * mopac  : nome do programa de onde foi calculada a estrutura eletrónica
+ * 0      : parâmetro não relevante com grid 0
+ * 0      : parâmetro não relevante com grid 0
+ * 0      : parâmetro não relevante com grid 0
+ * 0      : parâmetro não relevante com grid 0
+ * EW     : Keyword para o método de combinação de orbitais moleculares
+
+
+
 
 # Análise de resultados
 
