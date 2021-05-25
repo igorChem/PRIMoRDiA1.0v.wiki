@@ -208,19 +208,38 @@ O resultado no Pymol pode ser conferido na figura abaixo
 
 ![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img24.png)
 
-
+Para demonstrar o limite da caixa, nós desativamos os objetos de volume e colorimos o objeto 2jof_PM7_lmoFOA_cube com a cor vermelha, resultando na figura abaixo
 
 ![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img25.png)
 
+Ativando somente o objeto de dureza local, é possível ver que o volume é renderizado somente dentro do volume da caixa. Para gerar uma imagem a partir dessa representação do descritor, desative o objeto cube, para sair a caixa vermelha, e selecione os residuos no qual o descritor está aparecendo sobre, como na figura abaixo
+
 ![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img26.png)
+
+Agora é só mostrar a representação de sticks para os residos selecionados, use o comando de "draw" com a resolução requerida e o comando "png" para salvar a imagem. O resultado desse processo deve ser similar ao da imagem abaixo
 
 ![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img27.png)
 
-![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img28.png)
+Mesma coisa fizemos para o descritor dual, ou netfilicidade, que mostra ao mesmo tempo as tendencias de ataque eletrofilico e nucleofilico, e na região escolhida da caixa a susceptibilidade ao ataque eletrofilico domina, principalmente na cadeia lateral do resido TRP-6. O resultado de reenderização da imagem o resultado deve ficar como o mostrado na próxima imagem.
 
+![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img28.png)
 
 ## Análise de densidade de estados de energia
 
+Uma das funcionalidades do PRIMoRDiA é escrever uma tabela de energia e um script para ser executado em R para a produção de um gŕafico de densidade de estados de energia. A análise desses dados é interessante para biopolimeros, devido a alta concentração de níveis de energia com a energia similar ao do HOMO e LUMO. Esse script é produzido quando a keyword "dos" é utilizada no campo de parametros do input e pode ser útil para avaliar o número de orbitais máximos utilizados ou a valor de corte de energia para contabilização dos orbitais moleculares. 
+
+Na pasta desse tutorial, depois que o input foi executado, deve ter arquivos com final "DOS.R" e "DOS". Para gerar uma imagem automaticamente com o script é só executar o comando 
+
+`Rscript  2jof_PM7_lmo_DOS.R` 
+
+E na pasta deve aparecer uma imagem como a figura abaixo
+
 ![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img31.png)
+
+E o comando abaixo cria a figura da densidade de estados para a TRP calculada normalmente com o PM7
+
+`Rscript  2jof_PM7_DOS.R` 
+
+Resultando na proxima imagem
 
 ![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img32.png)
