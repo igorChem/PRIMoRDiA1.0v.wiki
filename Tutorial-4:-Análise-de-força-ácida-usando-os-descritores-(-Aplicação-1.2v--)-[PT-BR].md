@@ -68,9 +68,9 @@ Os descritores locais condensados são valores dos descritores que são associad
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_4/wiki_images/img6.png)
 
-Na próxima figura é possível ver a tabela com alguns valores de descritores separados para alguns dos átomos de interesse em relaão ao valor de pKa. Em verde mostra os maiores valores e em rosa os menores. Cmpare com os dados mostrados na primeira tabela desse tutorial
+Na próxima figura é possível ver a tabela com alguns valores de descritores separados para alguns dos átomos de interesse em relaão ao valor de pKa. Em verde mostra os maiores valores e em rosa os menores. Compare com os dados mostrados na primeira tabela desse tutorial
 
-![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_4/wiki_images/img16.png)
+![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_4/wiki_images/img18.png)
 
 Os descritores volumetricos são escritos em um tipo de arquivo bem conhecido, gaussian cube, que são arquivos formatados para conter dados de vizualização de campos escalares em um grid, sendo que cada ponto de valor é associado a uma voxel (versão 3D de um pixel). O interessante desses arquivos é que a maioria dos pacotes gŕaficos para visualização molécular conseguem ler eles e produzir algum tipo de representação dessa informação visual. Abaixo vemos um exemplo de um arquivo desses para um descritor calculado para o PRIMoRDiA
 
