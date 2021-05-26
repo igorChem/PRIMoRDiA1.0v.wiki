@@ -126,16 +126,30 @@ A imagem abaixo é a dureza local para a última etapa da coordenada
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_5/wiki_images/img11.png)
 
+O PRIMoRDiA também escreve scripts especiais do R para a análise dos descritores para residos específicos, indicados no input, produzindo gráficos de barra com a média e o desvio padrão, como na figura abaixo para o descritor de eletrofilicidade, o mesmo que o NAS.
+
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_5/wiki_images/img12.png)
+
+E na próxima figura para a nucleofilicidade, ou descritor EAS
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_5/wiki_images/img13.png)
 
+Também, é acompanhado a variação desses valores durante a trajetória com o cálculo de médias móveis, como na figura abaixo é mostrado para densidade eletrônica em cada residuo 
+
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_5/wiki_images/img14.png)
+
+Na figura abaixo é mostrado para o primeiro método de dureza local 
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_5/wiki_images/img15.png)
 
+E em seguida as médias móveis para moleza local
+
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_5/wiki_images/img16.png)
 
+Podemos ver como a densidade eletrônica e a moleza local no LIG, o substrato, aumenta. Nessa estrutura de transição formada no produto da nossa simulação, o substrato forma uma ligação dupla quando o proton é doado, e como os descritores indicam o carbono e a moléculas receberam doação de carga. O aumento da moleza pode signiificar que agora com a dupla formada essa molécula tem maior propensão de formar ligações covalentes através de sobreposição de orbitais moleculares e também transferir carga. 
 
+Considerações finais
+
+Há diversar análises que podmeos fazer baseados nos descritores de reatividade, que por sua vez também são numerosos, para cada átomo envolvido e para cada residuo. O PRIMoRDiA fornece uma forma automática de dispor todos esses resultaods da forma mais pronta para análise possível. 
 
 
