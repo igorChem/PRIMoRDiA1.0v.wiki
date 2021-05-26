@@ -1,4 +1,4 @@
-Assim como na aproximação de orbitais congelados, FOA, nesse tutorial vamos explorar dois métodos de combinação de orbitais de fronteira para o ajuste desses descritores para macromoléculas. Para os cálculos, vamos utilizar um polipeptdeo recorrente em testes, a TRP-cage, que teve a estrutura eletrônica obtida usando métodos semiempiricos implementados no MOPAC, incluindo o método de escalonamento linear MOZYME. 
+Assim como na aproximação de orbitais congelados, FOA, nesse tutorial vamos explorar dois métodos de combinação de orbitais de fronteira para o ajuste desses descritores para macromoléculas. Para os cálculos, vamos utilizar um polipeptídeo recorrente em testes, a TRP-cage, que teve a estrutura eletrônica obtida usando métodos semiempiricos implementados no MOPAC, incluindo o método de escalonamento linear MOZYME. 
 
 Assuntos abordados nesse tutorial:
 * Cálculo dos descritores usando nossos métodos de banda dos orbitais de fronteira.
@@ -21,11 +21,11 @@ Confira nossos trabalhos para saber mais sobre como esses descritores foram dese
 2. Grillo, I. B., Urquiza-Carvalho, G. A., Bachega, J. F. R., & Rocha, G. B. (2020). Elucidating Enzymatic Catalysis Using Fast Quantum Chemical Descriptors. Journal of Chemical Information and Modeling, 60(2), 578-591.
 # Introdução
 
-O PRIMoRDiA é um programa que foi desenvolvido desde o início para o cálculo de descritores de reatividade para grandes moléculas com relevância para sistemas biológicos, mais especificamente proteínas e fragmentos de DNA/RNA. Essas moléculas são biopolímeros e possuem tem uma estrutura eletrónica peculiar, com vários orbitais moleculares com energias similares as do HOMO e LUMO e com distribuição espacial relevante para processos químicos que envolvam esses sistemas. 
+O PRIMoRDiA é um programa que foi desenvolvido desde o início para o cálculo de descritores de reatividade para grandes moléculas com relevância para sistemas biológicos, mais especificamente proteínas e fragmentos de DNA/RNA. Essas moléculas são biopolímeros e possuem tem uma estrutura eletrônica peculiar, com vários orbitais moleculares com energias similares as do HOMO e LUMO e com distribuição espacial relevante para processos químicos que envolvam esses sistemas. 
 
 # Arquivos, input e execução
 
-Os arquivos necessários para realizar o tutorial estão na pasta [data_test/tutorial_1_2/Tutorial_3](https://github.com/igorChem/PRIMoRDiA1.0v/tree/master/data_test/tutorials_1.2/Tutorial_3) deste repositório. Os arquivos correspondem a outputs programa mopac de cálculos feitos com método semi-empírico PM7, um com método de escalonamento linear mozyme [2jof_PM7_lmo.aux](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/2jof_PM7_lmo.aux), e sem esse método [2jof_PM7.aux](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/2jof_PM7.aux). Para cada um desses arquivos tem um arquivo de PDB, que são exatamente iguais em conteúdo e contém as informações relevantes ao biopolímero que vai ser utilizado pelo PRIMoRDiA para escrever descritores e representações especiais. Esses PDBs são baseados no que pode ser encontrado pelo código [2JOF](https://www.rcsb.org/structure/2JOF). A representação em cartoon desse polipeptideo se encontra abaixo
+Os arquivos necessários para realizar o tutorial estão na pasta [data_test/tutorial_1_2/Tutorial_3](https://github.com/igorChem/PRIMoRDiA1.0v/tree/master/data_test/tutorials_1.2/Tutorial_3) deste repositório. Os arquivos correspondem a outputs programa mopac de cálculos feitos com método semi-empírico PM7, um com método de escalonamento linear mozyme [2jof_PM7_lmo.aux](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/2jof_PM7_lmo.aux), e sem esse método [2jof_PM7.aux](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/2jof_PM7.aux). Para cada um desses arquivos tem um arquivo de PDB, que são exatamente iguais em conteúdo e contém as informações relevantes ao biopolímero que vai ser utilizado pelo PRIMoRDiA para escrever descritores e representações especiais. Esses PDBs são baseados no que pode ser encontrado pelo código [2JOF](https://www.rcsb.org/structure/2JOF). A representação em cartoon desse polipeptídeo se encontra abaixo
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img1.png)
 
@@ -45,22 +45,22 @@ A primeira keyword encontrada no arquivo é "#RT normal" para indicar que o Run 
 4. "0"           : Granularidade dos arquivos de cube a serem gerados para os descritores volumétricos, zero indica que esses cálculos de grid não serão gerados.
 5. "0"           : Número máximo de orbitais moleculares a ser utilizados pelo método BD
 6. "2jof_PM7.pdb": Nome do PDB com as informações de referência
-7. "0"           : Coordenada do eixo x para o centro da caixa a ser gerado para os descritores voluemétricos
-8. "0"           : Coordenada do eixo y para o centro da caixa a ser gerado para os descritores voluemétricos
-9. "0"           : Coordenada do eixo z para o centro da caixa a ser gerado para os descritores voluemétricos
+7. "0"           : Coordenada do eixo x para o centro da caixa a ser gerado para os descritores volumétricos
+8. "0"           : Coordenada do eixo y para o centro da caixa a ser gerado para os descritores volumétricos
+9. "0"           : Coordenada do eixo z para o centro da caixa a ser gerado para os descritores volumétricos
 10. "0"          : Tamanho do lado da caixa a ser gerada a partir do centro dado pelas coordenadas acima 
 11. "EW"         : Keyword para sinalizar o método de cálculo de descritores para macromoléculas ponderado por energia
 
-Para a produção de arquivos de cube, com dados volumétricos, é possivel limitar uma área de cálculo, para obter uma definição maior com menor custo computacional. Para isso é necessário definir um caixa onde o grid vai ser calculado, onde o centro e o tamanho é dado no arquivo de input, como foi indicado acima. 
+Para a produção de arquivos de cube, com dados volumétricos, é possível limitar uma área de cálculo, para obter uma definição maior com menor custo computacional. Para isso é necessário definir um caixa onde o grid vai ser calculado, onde o centro e o tamanho é dado no arquivo de input, como foi indicado acima. 
 
 O PRIMoRDiA tem implementado dois métodos para combinar esse orbitais moleculares:
 
 1. Band Density ( BD: sigla e Keyword utilizada dentro do programa )
 2. Energy weighted ( EW: sigla e Keyword utilizada dentro do programa )
 
-O primeiro é inspirado no cálculo de densidade eletrónica, só que considerando uma parte limitada dos orbitais moleculares a partir do HOMO, para os ocupados, e LUMO para os virtuais. O segundo é uma combinação que é ponderada pela diferença de energia dos orbitais moleculares dos orbitais de fronteira HOMO-LUMO. Há um limite para considerar esses orbitais que é definido por um valor de corte de energia definido pelo usuário. 
+O primeiro é inspirado no cálculo de densidade eletrônica, só que considerando uma parte limitada dos orbitais moleculares a partir do HOMO, para os ocupados, e LUMO para os virtuais. O segundo é uma combinação que é ponderada pela diferença de energia dos orbitais moleculares dos orbitais de fronteira HOMO-LUMO. Há um limite para considerar esses orbitais que é definido por um valor de corte de energia definido pelo usuário. 
 
-Vamos editar o arquivo de input para que a primeira entrada rode com o método BD e a segunda rode com uma caixa definida para os descritores volumétricos. Nesse exemplo vamos definir o centro da caixa nas cordenadas do nitorgênio da cadeia lateral do resíduo TRP_6, como mostrado a baixo no arquivo PDB 
+Vamos editar o arquivo de input para que a primeira entrada rode com o método BD e a segunda rode com uma caixa definida para os descritores volumétricos. Nesse exemplo vamos definir o centro da caixa nas coordenadas do nitrogênio da cadeia lateral do resíduo TRP_6, como mostrado a baixo no arquivo PDB 
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img3.png)
 
@@ -72,7 +72,7 @@ Finalmente, com esse input podemos colocar o programa para rodar com o seguinte 
 
 ` /path/to/PRIMoRDiA/PRIMoRDiA_1.0v_LINUX64 -f primordia.input `
 
-O programa deve finalizar a sua execução sem erros e produzir vários arquivos no diretório, com extensão ".cube', ".pym", ".lrd" e etc. Vamos explicar os arquivos com os resultados de descritores e como analisa-los na próxima secção do tutorial.
+O programa deve finalizar a sua execução sem erros e produzir vários arquivos no diretório, com extensão ".cube', ".pym", ".lrd" e etc. Vamos explicar os arquivos com os resultados de descritores e como analisá-los na próxima secção do tutorial.
 
 # Análise de resultados
 
@@ -119,7 +119,7 @@ A imagem resultante do comando anterior deve ser similar a figura seguinte
 
 ![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img12.png)
 
-Esse processo de colorir os átomos, renderizar e salvar essas imagens pode ser repetido para todos os outros descritores. Para os descritores de dureza local é interessante utilizar outros modos de ray tracing. Para próxima imagem mostrada, foi ativado no pymol o objeto 2jof_PM7_hardness_B, e executado os seguintes comandos no pymol
+Esse processo de colorir os átomos, renderizar e salvar essas imagens pode ser repetido para todos os outros descritores. Para os descritores de dureza local é interessante utilizar outros modos de ray tracing. Para próxima imagem mostrada, foi ativado no pymol o objeto 2jof_PM7_hardness_B, e executado os seguintes comandos no Pymol
 
 `set ray_trace_mode=1`
 
@@ -154,11 +154,11 @@ Para imagem seguinte o "ray_trace_mode" foi configurado para o valor "0", novame
 
 ## Descritores por resíduos
 
-Para macromoléculas biológicas há diversas análises focadas em propriedades e estáticas em função dos monomeros que os compoem. Na grande maioria, esses sistemas são proteínas que são compostas de fragmentos de amino-ácidos, chamados de resíduos de amino-ácidos. Da mesma forma que já apresentamos os descritores condensados para os átomos, é interessante analisar esses valores para cada um desses fragmentos do sistema. PRIMoRDiA utiliza as informações do PDB para somar os descritores dos átomos por residuo e escrever em um arquivo formatado, como na figura abaixo
+Para macromoléculas biológicas há diversas análises focadas em propriedades e estáticas em função dos monômeros que os compõem. Na grande maioria, esses sistemas são proteínas que são compostas de fragmentos de amino-ácidos, chamados de resíduos de amino-ácidos. Da mesma forma que já apresentamos os descritores condensados para os átomos, é interessante analisar esses valores para cada um desses fragmentos do sistema. PRIMoRDiA utiliza as informações do PDB para somar os descritores dos átomos por resíduo e escrever em um arquivo formatado, como na figura abaixo
 
 ![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img29.png)
 
-Esses dados podem ser facilmente selecionados/copiados e transferidos para uma tabela de excel/libreoffice, como é exemplificado na figura seguinte. Para uma dada trajetória, de dinâmica molecular ou coordenada de reação, valores para residuos especificos podem ser reunidos e analisados durante esses processos. Mais sobre isso é exemplificado no Tutorial 5.  
+Esses dados podem ser facilmente selecionados/copiados e transferidos para uma tabela de excel/libreoffice, como é exemplificado na figura seguinte. Para uma dada trajetória, de dinâmica molecular ou coordenada de reação, valores para resíduos específicos podem ser reunidos e analisados durante esses processos. Mais sobre isso é exemplificado no Tutorial 5.  
 
 ![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img30.png)
 
@@ -172,12 +172,12 @@ Para a outra entrada, 2jof_PM7.aux, também foi escrito um script desses, que de
 
 ![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img16.png)
 
-Depois da execução desse script, todos os arquivos cubes devem ser carregados, objetos de volume criado e as cores e opacidade ajustados. O resultado na tela pode parecer bem confuso, mas é possível desativar os objetos e deixar ativo somente o da estrutura da proteína, e os descritores de susceptibilidade a ataque eletrofilico (EAS sigla em inglês), e de suscpetibilidade ao ataque nucleofilico (NAS sgila em inglês), como mostrado na figura abaixo. 
+Depois da execução desse script, todos os arquivos cubes devem ser carregados, objetos de volume criado e as cores e opacidade ajustados. O resultado na tela pode parecer bem confuso, mas é possível desativar os objetos e deixar ativo somente o da estrutura da proteína, e os descritores de susceptibilidade a ataque eletrofílico (EAS sigla em inglês), e de susceptibilidade ao ataque nucleofilico (NAS sigla em inglês), como mostrado na figura abaixo. 
 
 ![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img17.png)
 
-Ainda na última figura, é mostrado alguns átomos selecionados, aqueles em que os volumes foram renderizados, que é possivel selecionar clicando na região da cadeia principal. Usando os comandos para mostrar sticks para os objetos selecionados, como já feito nesse tutorial.
-Nas próximas figuras é mostrado os comandos executados no pymol para renderizar (draw 1000, 900, antialias=2) e salvar a imamgem (png trp_dual.png)
+Ainda na última figura, é mostrado alguns átomos selecionados, aqueles em que os volumes foram renderizados, que é possível selecionar clicando na região da cadeia principal. Usando os comandos para mostrar sticks para os objetos selecionados, como já feito nesse tutorial.
+Nas próximas figuras é mostrado os comandos executados no Pymol para renderizar (draw 1000, 900, antialias=2) e salvar a imagem (png trp_dual.png)
 
 ![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img18.png)
 
@@ -200,7 +200,7 @@ Usando novamente o comando "draw" e "png", como nos exemplos anteriores, a image
 ![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img23.png)
 
 A produção desses descritores tem um custo computacional que escala na terceira potencia com o tamanho do grid. E para sistemas moleculares bem maiores que moléculas orgânicas comuns, com até 30 a 50 átomos, o tamanho da caixa padrão faz com as voxels fique bem espaçadas, perdendo a resolução. A solução seria usar um tamanho de grid maior, que torna o cálculo computacionalmente bem custoso. 
-Uma função que pode ser de grande utilidade para sistemas grandes, principalmente sistemas enzimáticos, é calcular esses descritores para uma caixa cubica de tamanho limitado para comprender uma região de interesse. Isso foi feito para a segunda entrada do input desse tutorial, 2jof_PM7_lmo.aux, com uma caixa de lado de 10 angstrons centrada no nitrogênio da cadeia lateral do residuo TRP-6. Os resultados podem ser visualizados no Pymol como no caso anterior, abrido o Pymol e executando na área de linha de comando do Pymol o seguinte comando
+Uma função que pode ser de grande utilidade para sistemas grandes, principalmente sistemas enzimáticos, é calcular esses descritores para uma caixa cubica de tamanho limitado para compreender uma região de interesse. Isso foi feito para a segunda entrada do input desse tutorial, 2jof_PM7_lmo.aux, com uma caixa de lado de 10 angstrons centrada no nitrogênio da cadeia lateral do resíduo TRP-6. Os resultados podem ser visualizados no Pymol como no caso anterior, aberto o Pymol e executando na área de linha de comando do Pymol o seguinte comando
 
 `@2jof_PM7_lmo_pymols.pym`
 
@@ -212,7 +212,7 @@ Para demonstrar o limite da caixa, nós desativamos os objetos de volume e color
 
 ![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img25.png)
 
-Ativando somente o objeto de dureza local, é possível ver que o volume é renderizado somente dentro do volume da caixa. Para gerar uma imagem a partir dessa representação do descritor, desative o objeto cube, para sair a caixa vermelha, e selecione os residuos no qual o descritor está aparecendo sobre, como na figura abaixo
+Ativando somente o objeto de dureza local, é possível ver que o volume é renderizado somente dentro do volume da caixa. Para gerar uma imagem a partir dessa representação do descritor, desative o objeto cube, para sair a caixa vermelha, e selecione os resíduos no qual o descritor está aparecendo sobre, como na figura abaixo
 
 ![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img26.png)
 
@@ -220,13 +220,13 @@ Agora é só mostrar a representação de sticks para os residos selecionados, u
 
 ![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img27.png)
 
-Mesma coisa fizemos para o descritor dual, ou netfilicidade, que mostra ao mesmo tempo as tendencias de ataque eletrofilico e nucleofilico, e na região escolhida da caixa a susceptibilidade ao ataque eletrofilico domina, principalmente na cadeia lateral do resido TRP-6. O resultado de reenderização da imagem o resultado deve ficar como o mostrado na próxima imagem.
+Mesma coisa fizemos para o descritor dual, ou netfilicidade, que mostra ao mesmo tempo as tendencias de ataque eletrofílico e nucleofilico, e na região escolhida da caixa a susceptibilidade ao ataque eletrofílico domina, principalmente na cadeia lateral do resido TRP-6. O resultado de renderização da imagem o resultado deve ficar como o mostrado na próxima imagem.
 
 ![Pymol Script](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_3/wiki_images/img28.png)
 
 ## Análise de densidade de estados de energia
 
-Uma das funcionalidades do PRIMoRDiA é escrever uma tabela de energia e um script para ser executado em R para a produção de um gŕafico de densidade de estados de energia. A análise desses dados é interessante para biopolimeros, devido a alta concentração de níveis de energia com a energia similar ao do HOMO e LUMO. Esse script é produzido quando a keyword "dos" é utilizada no campo de parametros do input e pode ser útil para avaliar o número de orbitais máximos utilizados ou a valor de corte de energia para contabilização dos orbitais moleculares. 
+Uma das funcionalidades do PRIMoRDiA é escrever uma tabela de energia e um script para ser executado em R para a produção de um gŕafico de densidade de estados de energia. A análise desses dados é interessante para biopolímeros, devido a alta concentração de níveis de energia com a energia similar ao do HOMO e LUMO. Esse script é produzido quando a keyword "dos" é utilizada no campo de parâmetros do input e pode ser útil para avaliar o número de orbitais máximos utilizados ou a valor de corte de energia para contabilização dos orbitais moleculares. 
 
 Na pasta desse tutorial, depois que o input foi executado, deve ter arquivos com final "DOS.R" e "DOS". Para gerar uma imagem automaticamente com o script é só executar o comando 
 
