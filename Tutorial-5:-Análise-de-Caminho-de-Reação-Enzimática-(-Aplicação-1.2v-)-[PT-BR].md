@@ -95,7 +95,7 @@ Os descritores para o carbono C1 estão na próxima figura. Tem bastante coisa i
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_5/wiki_images/img4.png)
 
-Os descritores para o átomo transferido, o hidrigênio do DHAP (H1), se encontra na figura de baixo. 
+Os descritores para o átomo transferido, o hidrogênio do DHAP (H1), se encontra na figura de baixo. Os descritores baseados nos orbitais moleculares, como electrophilicidade, nucleofilicidade e netfilicidade mostraram variação mas com valores muito baixos. 
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_5/wiki_images/img5.png)
 
