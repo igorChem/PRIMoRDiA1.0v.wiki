@@ -111,17 +111,18 @@ As pŕoximas figuras foram resultado do processo de reenderização no pymol par
 
 Esses valores podem sofrer pequenos ajuster para melhorar o destaque dos átomo com o maior valor de dureza. Depois, com o comando "ray" seguido do "png" as imagens foram salvas. 
 
-A imgagem abaixo é a dureza local para a primeira etapa da coordenada
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_5/wiki_images/img8.png)
 
-A imgagem abaixo é a dureza local para a sétima etapa da coordenada
+A imagem abaixo é a dureza local para a primeira etapa da coordenada
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_5/wiki_images/img9.png)
 
-A imgagem abaixo é a dureza local para a última etapa da coordenada
+A imagem abaixo é a dureza local para a sétima etapa da coordenada
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_5/wiki_images/img10.png)
+
+A imagem abaixo é a dureza local para a última etapa da coordenada
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_5/wiki_images/img11.png)
 
