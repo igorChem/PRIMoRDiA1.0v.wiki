@@ -4,9 +4,7 @@ _Esse tutorial faz parte do conjunto básico feito para explorar as funcionalida
 
 _Tutorial em desenvolvimento. Erros, instabilidades e dúvidas, por favor, mandar para barden.igor@gmail.com_
 
-
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_1/wiki_images/img00.png)
-
 
 # Introdução
 
@@ -87,19 +85,33 @@ Esses valores são mapeados para as coordenadas de cada núcleo atômico, confor
 
 ## Descritores Locais Volumétricos 
 
-O outro tipo de representação é volumétrico, onde os arquivos de cubo gerados são usados ​​para renderizar seu campo escalar contido. Nas próximas imagens, mostraremos como gerar esta representação gráfica para os descritores de reatividade mais utilizados utilizando o software Pymol. Você pode baixar Pymol do repositório (para Linux). Recomendamos fortemente que você faça os [tutoriais](https://pymol.org/dokuwiki/doku.php?id=tutorials) básicos do Pymol, especialmente se desejar usá-lo para gerar suas figuras científicas, como fizemos várias vezes em nossas publicações. Os próximos passos consistem em gerar a renderização de volume em Pymol, um objeto que representa graficamente o campo escalar no espaço tridimensional, atribuindo a cada [voxel] (https://en.wikipedia.org/wiki/Voxel) de uma certa cor de valor e uma opacidade. A opacidade é um recurso importante, pois você precisa definir pelo menos dois níveis, cada um com uma cor diferente. Se esses dois ou mais níveis tiverem a mesma opacidade, apenas o mais próximo das bordas dos limites da grade aparecerá.
+O outro tipo de representação é volumétrico, onde os arquivos de cubo gerados são usados ​​para renderizar seu campo escalar contido. Nas próximas imagens, mostraremos como gerar esta representação gráfica para os descritores de reatividade mais utilizados utilizando o software Pymol. Você pode baixar Pymol do repositório (para Linux). Recomendamos fortemente que você faça os [tutoriais](https://pymol.org/dokuwiki/doku.php?id=tutorials) básicos do Pymol, especialmente se desejar usá-lo para gerar suas figuras científicas, como fizemos várias vezes em nossas publicações. Os próximos passos consistem em gerar a renderização de volume em Pymol, um objeto que representa graficamente o campo escalar no espaço tridimensional, atribuindo a cada [voxel](https://en.wikipedia.org/wiki/Voxel) de uma certa cor de valor e uma opacidade. A opacidade é um recurso importante, pois você precisa definir pelo menos dois níveis, cada um com uma cor diferente. Se esses dois ou mais níveis tiverem a mesma opacidade, apenas o mais próximo das bordas dos limites da grade aparecerá. 
 
-
+O PRIMoRDiA escreve scripts para automatizar a visualização desses arquivos no Pymol, vamos executar um deles para a acroleina calculada com semiempirico. Abra o Pymol e digite o comando que ta em destaque na figura abaixo.  
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_1/wiki_images/img7.png)
 
-
+Depois da execução desse comando, todos os arquivos cube vão ser carregados, como mostrado na figura abaixo 
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_1/wiki_images/img8.png)
 
+Se selecionarmos o objeto acroleinFOA_EAS_vol, mostraremos sómente o descritores de susceptibilidade a ataque eletrofìlico. Usando o comando 
+
+` draw 1000,800,antialias=2` 
+
+se renderiza uma imagem com resolução 1000X800 pixels, e com parâmetro para aumentar a qualidade da imagem. seguido do comando de 
+
+`png acrolein_eas.png`
+
+salva a imagem em um arquivo em formato png na pasta, como mostrada abaixo 
+
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_1/wiki_images/img9.png)
 
+O mesmo processo pode ser repetido para os outros objetos de volume. Também é possível usar a interface do Pymol para alterar os valores de superficie, cores e opacidades. Abaixo, a dureza loca é objeto desse exemplo
+
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_1/wiki_images/img10.png)
+
+Na figura abaixo mostramos os descritores para a acroleína para todos os métodos de cálculo estados, mostrando os lugares sucsetíveis da molécula para receber ataques eletrofílicos (azul) e nucleofílicos ( rosa ).  
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_1/wiki_images/img11.png)
 
