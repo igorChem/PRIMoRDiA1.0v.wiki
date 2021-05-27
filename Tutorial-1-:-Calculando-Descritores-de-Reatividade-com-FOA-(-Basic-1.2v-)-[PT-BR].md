@@ -59,22 +59,41 @@ A flag "-f" indica que o pŕoximo argumento é um arquivo de input formatada par
 
 # Análise dos Resultados
 
+Os descritores de reatividade são calculados como quantidades globais, propriedades de todo o sistema em consideração, e locais, que é um mapeamento da reatividade sobre a topologia do sistema molecular. O PRIMoRDiA escreve arquivos com extensão ".GRD" para os descritores globais de cada entrada do sistema, e ".lrd" para os locais condensados e ".cube" para os locais volumétricos. Também escreve um arquivo com o final ".global", onde todos os descritores globais calculados são reunidos. 
 
-## Descritores Globais 
+Se abrirmos esse arquivo, primordia.global encontraremos dados como mostrado na próxima
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_1/wiki_images/img3.png)
 
+Esses dados podem ser selecionados e transferidos facilmente para uma tabela de excel/libreoffice, como mostrado na figura abaixo 
+
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_1/wiki_images/img4.png)
+
+Para o Potencial de Ionização (IP), os valores ficaram em torno de 10 eV, com exceção dos resultados calculados a partir da saída GAUSSIAN, que utilizou o método DFT e apresentou 7 eV. Este valor é a energia necessária para extrair um elétron do sistema e é a base para outros descritores de reatividade junto com a afinidade eletrônica (EA), que é a mudança de energia quando o sistema recebe um elétron. O Potencial Químico Eletrônico (ECP) é o descritor do DFT conceitual que mede a propensão de um sistema molecular para doar elétrons, o que é muito semelhante entre os métodos ab intio/DFT usados ​​aqui para a acroleína, mostrando a molécula mais propensa a doar elétrons quando os descritores provêm do cálculo semi-empírico. O ECP frequentemente é um valor negativo que vem da derivada da energia eletrônica em relação ao número de elétrons, ou seja, os sistemas requerem energia para doar elétrons. Assim, interpretamos esses resultados como os menos negativos, pois requerem menos energia para doar elétrons e, assim, reagir por meio do processo de transferência de carga.
+
+A dureza é a segunda derivada da energia eletrônica em relação ao número de elétrons e portanto a derivada do ECP em relação ao número de elétrons. Esses descritores indicam a resistência do sistema em doar elétrons, e um sistema com maior dureza é mais estável quimicamente. Os maiores valores de dureza calculados para a acroleína foram com os métodos Hartree-Fock e o azul-petróleo com DFT. Assim, podemos concluir que o método DFT indicou a acroleína com maior propensão em doar seus elétrons e participar de uma reação química fazendo isso. A dureza sendo a derivada do ECP indica como ela mudará conforme a densidade do elétron se move do sistema. Assim, um sistema pode ter um alto ECP, mas a alta dureza tornará a transferência da densidade do elétron mais difícil.
+
+Energia de estabilização de um sistema para receber todos os elétrons possíveis é medida pela eletrofilicidade total. O número máximo correspondente de elétrons que o sistema pode receber é dado pelo descritor nMax e, finalmente, a diferença entre os orbitais moleculares da fronteira, HOMO e LUMO, 'gap' é o último descritor da lista. Para o método FOA, o gap e a dureza são a mesma quantidade, embora, para o método de aproximação por diferenças finitas, isso não é verdade e as duas informações possam ser relevantes.
 
 ## Descritores Locais Condensados 
 
+Agora, vamos analisar e interpretar os descritores locais calculados, que são quantidades que são atribuídas a um ponto no espaço tridimensional. Existem duas maneiras comuns de representar os descritores locais para moléculas, que são implementadas no PRIMoRDiA. O primeiro é o condensado em átomo, onde os valores são atribuídos a cada átomo e são enviados como uma lista. Todas as entradas do arquivo de entrada produzem um '.lrd', especificamente para métodos FOA (opção 1 no arquivo de entrada), o sufixo do arquivo 'FOA.lrd'. Portanto, devemos ter quatro desses arquivos em nosso diretório, como podemos verificar usando o comando 'ls' no terminal Linux. Na imagem abaixo, as informações desses arquivos foram transferidas para uma tabela do libreoffice calc. 
+
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_1/wiki_images/img5.png)
+
+Esses valores são mapeados para as coordenadas de cada núcleo atômico, conforme mostrado na figura acima, apresentando o oxigênio da acroleína como o mais reativo para receber um ataque eletrofílico, pois EAS significa susceptibilidade ao ataque eletrofílico. Os átomos de carbono da dupla ligação também apresentam valores significativos de EAS. O valor mais alto de NAS (susceptibilidade ao ataque nucleofílico) é do carbono 3. Existem muitos outros descritores que podem ser acessados ​​e a reatividade dos sistemas moleculares, e outras propriedades eletrônicas, podem ser mapeados para átomos específicos. Este tipo de representação fornece um meio de comparação quantitativa, intermolecular e intramolecular. Outros descritores serão explorados nos tutoriais avançados.
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_1/wiki_images/img6.png)
 
 ## Descritores Locais Volumétricos 
 
+O outro tipo de representação é volumétrico, onde os arquivos de cubo gerados são usados ​​para renderizar seu campo escalar contido. Nas próximas imagens, mostraremos como gerar esta representação gráfica para os descritores de reatividade mais utilizados utilizando o software Pymol. Você pode baixar Pymol do repositório (para Linux). Recomendamos fortemente que você faça os [tutoriais](https://pymol.org/dokuwiki/doku.php?id=tutorials) básicos do Pymol, especialmente se desejar usá-lo para gerar suas figuras científicas, como fizemos várias vezes em nossas publicações. Os próximos passos consistem em gerar a renderização de volume em Pymol, um objeto que representa graficamente o campo escalar no espaço tridimensional, atribuindo a cada [voxel] (https://en.wikipedia.org/wiki/Voxel) de uma certa cor de valor e uma opacidade. A opacidade é um recurso importante, pois você precisa definir pelo menos dois níveis, cada um com uma cor diferente. Se esses dois ou mais níveis tiverem a mesma opacidade, apenas o mais próximo das bordas dos limites da grade aparecerá.
+
+
+
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_1/wiki_images/img7.png)
+
+
 
 ![](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials_1.2/Tutorial_1/wiki_images/img8.png)
 
