@@ -22,7 +22,7 @@ This present repository can be cloned or downloaded as a zip file.
 The executable should work in all LINUX machines with the x86_64 architectures. 
 Thus there is no installation process needed as you can execute the application given the full path or using an alias defined on your .bashrc file. This can be done with the following line command in your terminal emulator.
 
-`echo "alias primordia='/home/user/path/to/executable/PRIMoRDiA1.0v/PRIMoRDiA_1.0v_LINUX64 '" >> ~/.bashrc`
+`echo "alias primordia='/home/user/path/to/executable/PRIMoRDiA1.0v/PRIMoRDiA_1.2v_LINUX64 '" >> ~/.bashrc`
 
 Some problems may occur in the application execution if you do not have missing shared libraries. The execution error must point to the missing library, as the openMP for instance, and you can fix the problem by installing the libraries. Other errors we asked to be reported in the [issues](https://github.com/igorChem/PRIMoRDiA1.0v/issues) page of the present repository. 
 
@@ -38,7 +38,13 @@ sudo apt install libeigen3-dev
 cd ~/PRIMoRDiA1.0v 
 cmake .  
 make  
-```
+````
+
+To put the generated executable in your path you can execute the command below
+
+echo "alias primordia='/home/user/path/to/executable/PRIMoRDiA1.0v/PRIMoRDiA_1.2v_LINUX64 '" >> ~/.bashrc`
+
+
 **These pacakges can be easily found and installed in the linux debian/ubuntu based distro repos**
 
 # General Usage
