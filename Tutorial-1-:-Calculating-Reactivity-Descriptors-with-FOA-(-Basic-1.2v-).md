@@ -1,1 +1,0 @@
-Here, we will see how to use the software to obtain the reactivity descriptors using the information of the frontier molecular orbitals through the frozen orbital approximation (FOA)
