@@ -1,1 +1,0 @@
-Finite Differences calculations tutorial
