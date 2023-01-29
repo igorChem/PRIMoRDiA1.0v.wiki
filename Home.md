@@ -62,8 +62,5 @@ The flag that must be set after the executable name is "-input", as the "-op" in
 
 This command above will generate a file with the basic structure of an input file required for the reactivity descriptors evaluation by PRIMoRDiA software for the MOPAC output files found on the current directory, like in the [example from tutorial 1](https://github.com/igorChem/PRIMoRDiA1.0v/blob/master/data_test/tutorials/tutorial_1/primordia.input). The run option 1, indicated by the integer provided after the flag "-op" indicates that the RD calculations for these files must be performed with the frozen orbital approximation, a type of calculation, in the user guide more details about the methods and theory can be found. 
 
-# Tutorials (In development)
-
-Complete tutorials will be provided in PDF files in the next stable version.
 
 
